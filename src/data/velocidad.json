@@ -35,6 +35,13 @@
  "fotos_perezosas": {
   "saltar": 3
  },
+ "hojas_limpiar": {
+  "activo": true,
+  "_nota": "scripts/hojas-limpiar.mjs (despues de hojas.mjs): quita de /css/r-*.css las reglas cuyas clases o ids no aparecen en ninguna pagina ni en ningun guion de public/. 'conservar': familias de clases que se dejan siempre (las ponen guiones al vuelo).",
+  "conservar": [
+   "^(is-|has-|e--ua-|elementor-motion|elementor-sticky|animated|swiper-|dialog-|cmplz-|joinchat|she-|e-lazyloaded|elementor-lightbox|pswp)"
+  ]
+ },
  "guiones_aplazar": {
   "activo": true,
   "tope_ms": 6000,
