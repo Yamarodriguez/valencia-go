@@ -200,9 +200,21 @@ traducidas): antes de la Fase 7 hay que repetir la cadena de datos.
 
 ## Estado (se actualiza al cerrar cada fase)
 - Fase actual: 2 cerrada técnicamente (falta el visto bueno del propietario
-  a la web de pruebas); 5 y 6 hechas; 7 preparada. Sin hacer: 3 (rediseño:
-  el propietario no lo ha pedido; se le ofrece) y 4 (contenido nuevo: no hay
-  datos del propietario).
+  a la web de pruebas); 5 y 6 hechas; 7 preparada. Fase 3 en marcha (ver
+  abajo); sin hacer: 4 (contenido nuevo: no hay datos del propietario).
+- Fase 3 (14-12-2026, rama `rediseno-nuevo`): el propietario pidió quedarse
+  solo con el diseño original y hacer uno nuevo "más profesional y bonito".
+  Se retiraron las opciones 1-3 (propio, getyourguide, civitatis) y queda
+  `public/rediseno/nuevo.css`: Lato en todo (sin la letra redondeada salvo
+  el logotipo), titulares azul marino #0B2234, naranja #D14E0A solo en
+  botones y acentos, fichas de tour blancas con sombra, pie azul marino con
+  los sellos sobre tarjeta blanca. El selector de la web de pruebas tiene
+  Original · Nuevo. Falta el visto bueno del propietario; no está en main.
+  Anchos de página comprobados igual que el original en 11 páginas a 390,
+  768 y 1366 (/quienes-somos/ ya se salía en el original).
+- 2-12-2026: main volvió a publicar la copia fiel (df03498); la web
+  Excursiones Valencia está en la rama `empresa-nueva` y en la etiqueta
+  `excursiones-valencia-guardada`. Netlify se quedó sin crédito y no publicó.
 - Hecho Fase 0 (5-10-2026, 83b72f8); Fase 1 (5-10-2026, ec93a15…a313e80);
   Fase 2 (6-10-2026, 7acd4ab…c3a9c3f): 1.020 páginas, todo a 0.
 - Fases 5 y 6 y preparación de la 7: 6-10-2026 (ver arriba).

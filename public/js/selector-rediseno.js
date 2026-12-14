@@ -1,6 +1,6 @@
 /*
  * selector-rediseno.js — barra para elegir el diseño en la web de PRUEBAS
- * (Fase 3): Original · 1 Propio · 2 GetYourGuide · 3 Civitatis.
+ * (Fase 3): Original · Nuevo (las opciones 1-3 se retiraron el 14-12-2026).
  * Cambia la hoja de rediseño al momento, sin recargar, y recuerda la elección
  * en el navegador al pasar de página. Se enciende con "selectorRediseno": true
  * en src/data/site.json y se apaga antes del cambio de dominio.
@@ -8,10 +8,12 @@
  */
 (function () {
   'use strict';
-  var OPCIONES = [['', 'Original'], ['propio', '1 · Propio'], ['getyourguide', '2 · GetYourGuide'], ['civitatis', '3 · Civitatis']];
+  var OPCIONES = [['', 'Original'], ['nuevo', 'Nuevo']];
+  var VALIDAS = OPCIONES.map(function (o) { return o[0]; });
   var CLAVE = 'vgo-rediseno';
   var actual = '';
   try { actual = localStorage.getItem(CLAVE) || ''; } catch (e) {}
+  if (VALIDAS.indexOf(actual) < 0) actual = ''; // una opcion retirada vuelve al original
 
   function aplicar(nombre) {
     actual = nombre;

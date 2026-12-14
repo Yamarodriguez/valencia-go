@@ -1,0 +1,272 @@
+/*
+ * Rediseño "Nuevo" (14-12-2026). Hoja propia sobre el MISMO contenido: no se
+ * toca ni un texto ni la estructura; es la última hoja del <head> y se
+ * enciende con el selector de la web de pruebas o con "rediseno": "nuevo"
+ * en src/data/site.json.
+ *
+ * Idea: agencia de viajes seria y cálida. Fondo blanco y arena, titulares en
+ * azul marino con Lato muy gruesa (sin la letra redondeada salvo en el
+ * logotipo), el naranja de la marca solo para acentos y botones, fichas de
+ * tour blancas con foto grande y sombra suave, pie azul marino.
+ *
+ * Paleta (contraste comprobado sobre blanco):
+ *   tinta   #0B2234 (16:1)   texto  #3A4754 (9,5:1)   suave #5B6B79 (5,5:1)
+ *   naranja #D14E0A (4,4:1, botones en negrita) · naranja marca #FF720D (adornos)
+ *   azul    #006991 (6,1:1)  arena  #F6F4F1           línea #E8E3DC
+ */
+body.elementor-kit-67 {
+  --vg-tinta: #0B2234; --vg-texto: #3A4754; --vg-suave: #5B6B79;
+  --vg-naranja: #D14E0A; --vg-naranja-hover: #B5430A; --vg-marca: #FF720D;
+  --vg-azul: #006991; --vg-arena: #F6F4F1; --vg-linea: #E8E3DC;
+  --vg-sombra: 0 1px 2px rgba(11, 34, 52, .06), 0 8px 24px rgba(11, 34, 52, .08);
+  --vg-sombra-alta: 0 2px 4px rgba(11, 34, 52, .06), 0 20px 44px rgba(11, 34, 52, .16);
+  --e-global-color-text: #3A4754;
+  --e-global-typography-primary-font-family: "Lato"; --e-global-typography-primary-font-weight: 900;
+  --e-global-typography-secondary-font-family: "Lato"; --e-global-typography-secondary-font-weight: 700;
+  --e-global-typography-text-font-family: "Lato";
+  --e-global-typography-accent-font-family: "Lato";
+  color: var(--vg-texto);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* ================= letra ================= */
+body.elementor-kit-67 h1, body.elementor-kit-67 h2, body.elementor-kit-67 h3,
+body.elementor-kit-67 h4, body.elementor-kit-67 h5, body.elementor-kit-67 h6,
+body.elementor-kit-67 .elementor-heading-title,
+body.elementor-kit-67 .elementor-widget-text-editor,
+body.elementor-kit-67 .elementor-icon-list-text,
+body.elementor-kit-67 .elementor-button,
+body.elementor-kit-67 .elementor-nav-menu a,
+body.elementor-kit-67 .elementor-tab-title, body.elementor-kit-67 .elementor-accordion-title,
+body.elementor-kit-67 .e-n-accordion-item-title-text,
+body.elementor-kit-67 .elementor-post__title, body.elementor-kit-67 .elementor-post-info,
+body.elementor-kit-67 input, body.elementor-kit-67 textarea, body.elementor-kit-67 select,
+body.elementor-kit-67 .vgo-banner { font-family: "Lato", -apple-system, "Segoe UI", sans-serif !important; }
+
+body.elementor-kit-67 h1, body.elementor-kit-67 h1.elementor-heading-title { font-weight: 900 !important; letter-spacing: -0.025em; line-height: 1.08 !important; }
+body.elementor-kit-67 h2, body.elementor-kit-67 h2.elementor-heading-title { font-weight: 900 !important; letter-spacing: -0.02em; line-height: 1.15 !important; }
+body.elementor-kit-67 h3, body.elementor-kit-67 h3.elementor-heading-title,
+body.elementor-kit-67 h4, body.elementor-kit-67 h4.elementor-heading-title { font-weight: 700 !important; letter-spacing: -0.01em; line-height: 1.3 !important; }
+/* color de titulares: solo los que no traen color propio (los de foto siguen blancos) */
+body.elementor-kit-67 h1, body.elementor-kit-67 h2, body.elementor-kit-67 h3, body.elementor-kit-67 h4,
+body.elementor-kit-67 .elementor-heading-title { color: var(--vg-tinta); }
+body.elementor-kit-67 .elementor-widget-text-editor { color: var(--vg-texto); line-height: 1.7; }
+body.elementor-kit-67 .elementor-widget-text-editor strong, body.elementor-kit-67 .elementor-widget-text-editor b { color: inherit; font-weight: 700; }
+body.elementor-kit-67 .elementor-widget-text-editor a:not(.elementor-button) { color: var(--vg-azul); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+body.elementor-kit-67 ::selection { background: #FFE2CC; color: var(--vg-tinta); }
+
+/* tamaños: titulares de sección grandes y en tinta (antes naranjas o casi negros) */
+body.elementor-kit-67 .elementor-location-single h2.elementor-heading-title,
+body.elementor-kit-67 [data-elementor-type="wp-page"] h2.elementor-heading-title,
+body.elementor-kit-67 .elementor-location-archive h2.elementor-heading-title { color: var(--vg-tinta) !important; }
+.elementor-70 .elementor-element-1c42dc7 .elementor-heading-title,
+body.elementor-kit-67 .elementor-element-992e3d0 .elementor-heading-title,
+body.elementor-kit-67 .elementor-element-07788fc .elementor-heading-title,
+body.elementor-kit-67 .elementor-element-921f4aa .elementor-heading-title,
+body.elementor-kit-67 .elementor-element-69c8c90 .elementor-heading-title { font-size: clamp(26px, 1.6vw + 18px, 44px) !important; }
+body.elementor-kit-67 h1, body.elementor-kit-67 h2, body.elementor-kit-67 h3, body.elementor-kit-67 .elementor-heading-title { overflow-wrap: break-word; hyphens: manual; }
+
+/* ================= botones ================= */
+body.elementor-kit-67 .elementor-button,
+body.elementor-kit-67 .woocommerce a.button, body.elementor-kit-67 .woocommerce button.button,
+body.elementor-kit-67 .single_add_to_cart_button {
+  background-color: var(--vg-naranja) !important; color: #fff !important; fill: #fff !important;
+  border: 0 !important; border-radius: 10px !important;
+  font-weight: 700 !important; font-size: 15px !important; letter-spacing: .01em !important; text-transform: none !important;
+  padding: 14px 24px !important; box-shadow: 0 1px 2px rgba(11, 34, 52, .12), 0 6px 16px rgba(209, 78, 10, .22) !important;
+  transition: background-color .2s ease, transform .2s ease, box-shadow .2s ease !important;
+}
+body.elementor-kit-67 .elementor-button:hover, body.elementor-kit-67 .single_add_to_cart_button:hover {
+  background-color: var(--vg-naranja-hover) !important; transform: translateY(-1px);
+  box-shadow: 0 2px 4px rgba(11, 34, 52, .12), 0 10px 22px rgba(209, 78, 10, .28) !important;
+}
+body.elementor-kit-67 .elementor-button { max-width: 100%; white-space: normal; line-height: 1.25 !important; }
+body.elementor-kit-67 .elementor-button .elementor-button-text { text-transform: none; }
+body.elementor-kit-67 .elementor-button .elementor-button-text::first-letter { text-transform: uppercase; }
+body.elementor-kit-67 .elementor-button svg, body.elementor-kit-67 .elementor-button svg * { fill: #fff !important; }
+/* los botones de la cabecera (menú, carrito) no son botones de acción */
+body.elementor-kit-67 .elementor-location-header .elementor-button {
+  background-color: transparent !important; box-shadow: none !important; padding: 8px !important; transform: none !important;
+}
+body.elementor-kit-67 .elementor-location-header .elementor-button svg, body.elementor-kit-67 .elementor-location-header .elementor-button svg * { fill: var(--vg-tinta) !important; }
+
+/* ================= cabecera ================= */
+/* tira de reclamos: azul marino, texto claro y pequeño */
+body.elementor-kit-67 .elementor-location-header .vgo-banner { background: var(--vg-tinta) !important; color: #DCE6EE !important; border: 0 !important; font-size: 13px; }
+body.elementor-kit-67 .elementor-location-header .vgo-banner * { color: #DCE6EE !important; }
+body.elementor-kit-67 .elementor-location-header .vgo-banner__title { color: #FFB27A !important; font-weight: 700; }
+/* filas de contacto e idioma: blancas con línea fina */
+body.elementor-kit-67 .elementor-location-header .e-con { background-color: #fff !important; }
+body.elementor-kit-67 .elementor-location-header .elementor-icon-list-text { color: var(--vg-tinta) !important; font-size: 13px !important; font-weight: 700; }
+body.elementor-kit-67 .elementor-location-header .elementor-icon-list-icon svg, body.elementor-kit-67 .elementor-location-header .elementor-icon-list-icon i { fill: var(--vg-naranja) !important; color: var(--vg-naranja) !important; }
+body.elementor-kit-67 .elementor-location-header > .e-con > .e-con:last-child,
+body.elementor-kit-67 .elementor-location-header > .e-con:last-child { box-shadow: 0 1px 0 var(--vg-linea), 0 8px 24px rgba(11, 34, 52, .05); }
+/* menú principal */
+body.elementor-kit-67 .elementor-location-header .elementor-nav-menu--main a.elementor-item {
+  color: var(--vg-tinta) !important; font-weight: 700 !important; font-size: 14px !important; letter-spacing: .02em !important;
+  text-transform: none !important; padding: 10px 14px !important; position: relative;
+}
+body.elementor-kit-67 .elementor-location-header .elementor-nav-menu--main a.elementor-item::after {
+  content: ""; position: absolute; left: 14px; right: 14px; bottom: 2px; height: 2px; border-radius: 2px;
+  background: var(--vg-marca); transform: scaleX(0); transform-origin: left; transition: transform .2s ease; opacity: 1 !important;
+}
+body.elementor-kit-67 .elementor-location-header .elementor-nav-menu--main a.elementor-item:hover,
+body.elementor-kit-67 .elementor-location-header .elementor-nav-menu--main a.elementor-item-active { color: var(--vg-naranja) !important; }
+body.elementor-kit-67 .elementor-location-header .elementor-nav-menu--main a.elementor-item:hover::after,
+body.elementor-kit-67 .elementor-location-header .elementor-nav-menu--main a.elementor-item-active::after { transform: scaleX(1); }
+body.elementor-kit-67 .elementor-location-header .elementor-nav-menu--dropdown { border-radius: 12px; box-shadow: var(--vg-sombra-alta); overflow: hidden; border: 1px solid var(--vg-linea); }
+body.elementor-kit-67 .elementor-location-header .elementor-nav-menu--dropdown a { color: var(--vg-tinta) !important; font-weight: 600; background: #fff !important; }
+body.elementor-kit-67 .elementor-location-header .elementor-nav-menu--dropdown a:hover { background: var(--vg-arena) !important; color: var(--vg-naranja) !important; }
+/* logotipo: la versión azul (el blanco no se ve sobre la cabecera blanca) */
+body.elementor-kit-67 .elementor-location-header .elementor-widget-image img { content: url("/wp-content/uploads/2026/04/logo-valenciaandgo-azul.png"); width: auto !important; max-height: 44px; }
+/* selector de idioma: píldora fina */
+body.elementor-kit-67 .elementor-location-header .trp-shortcode-switcher__wrapper {
+  --bg: #fff !important; --bg-hover: var(--vg-arena) !important; --text: var(--vg-tinta) !important; --text-hover: var(--vg-naranja) !important;
+  --border: 1px solid var(--vg-linea) !important; --border-color: var(--vg-linea) !important; --border-radius: 999px !important;
+}
+
+/* ================= fotos principales (portada y categorías) ================= */
+.elementor-70 .elementor-element.elementor-element-dff3c28 { --min-height: 86vh; }
+.elementor-70 .elementor-element-dff3c28 > .elementor-background-overlay,
+.elementor-70 .elementor-element.elementor-element-dff3c28::before {
+  background: linear-gradient(180deg, rgba(11, 34, 52, .35) 0%, rgba(11, 34, 52, .15) 35%, rgba(11, 34, 52, .70) 100%) !important; opacity: 1 !important;
+}
+.elementor-70 .elementor-element-cb607ae .elementor-heading-title { font-size: clamp(40px, 5.6vw, 76px) !important; text-shadow: 0 2px 30px rgba(0, 0, 0, .25); }
+.elementor-70 .elementor-element-b47feba, .elementor-70 .elementor-element-b47feba p { font-size: 20px !important; line-height: 1.5 !important; color: #F1F5F8 !important; }
+.elementor-70 .elementor-element.elementor-element-b54be20 { --width: auto; width: auto; max-width: none; --padding-left: 20px; --padding-right: 20px; --padding-top: 8px; --padding-bottom: 8px; background: rgba(255, 255, 255, .14) !important; border: 1px solid rgba(255, 255, 255, .35); backdrop-filter: blur(8px); border-radius: 999px; }
+.elementor-70 .elementor-element-b54be20 * { color: #fff !important; letter-spacing: .03em; font-weight: 700 !important; font-size: 14px !important; white-space: nowrap; margin: 0 !important; background: transparent !important; box-shadow: none !important; border: 0 !important; backdrop-filter: none !important; padding: 0 !important; }
+.elementor-70 .elementor-element-9538bf5 .elementor-button { font-size: 16px !important; padding: 17px 30px !important; }
+
+/* ================= fichas de tour (plantilla 8411, en toda la web) ================= */
+body.elementor-kit-67 .elementor-8411.e-loop-item {
+  background: #fff !important; border-radius: 16px !important; overflow: hidden;
+  border: 1px solid var(--vg-linea); box-shadow: var(--vg-sombra);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+body.elementor-kit-67 .elementor-8411.e-loop-item:hover { transform: translateY(-4px); box-shadow: var(--vg-sombra-alta); }
+body.elementor-kit-67 .elementor-8411 > .e-con { background: transparent !important; --padding-top: 0px; --padding-right: 0px; --padding-bottom: 0px; --padding-left: 0px; padding: 0 !important; border: 0 !important; border-radius: 0 !important; }
+body.elementor-kit-67 .elementor-8411 .elementor-widget-image { overflow: hidden; }
+body.elementor-kit-67 .elementor-8411 .elementor-widget-image img {
+  width: 100% !important; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 0 !important; display: block;
+  transition: transform .5s ease;
+}
+body.elementor-kit-67 .elementor-8411.e-loop-item:hover .elementor-widget-image img { transform: scale(1.05); }
+/* etiqueta de categoría sobre la foto: píldora blanca */
+body.elementor-kit-67 .elementor-8411 .bag, body.elementor-kit-67 .elementor-8411 .bag > *, body.elementor-kit-67 .elementor-8411 .bag p {
+  background: transparent !important; box-shadow: none !important; padding: 0 !important; margin: 0 !important; width: auto !important; border: 0 !important;
+}
+body.elementor-kit-67 .elementor-8411 .bag a {
+  display: inline-block; background: rgba(255, 255, 255, .95) !important; color: var(--vg-tinta) !important; border-radius: 999px !important;
+  font-size: 12px !important; font-weight: 700 !important; letter-spacing: .02em; padding: 5px 12px !important; line-height: 1.3;
+  text-decoration: none !important; box-shadow: 0 2px 8px rgba(11, 34, 52, .18);
+}
+/* texto de la ficha */
+body.elementor-kit-67 .elementor-8411 .elementor-element-684b5cad { padding: 18px 20px 4px !important; --padding-top: 18px; --padding-left: 20px; --padding-right: 20px; }
+body.elementor-kit-67 .elementor-8411 h3.elementor-heading-title { font-size: 18px !important; line-height: 1.3 !important; font-weight: 700 !important; color: var(--vg-tinta) !important; }
+body.elementor-kit-67 .elementor-8411 h3.elementor-heading-title a { color: inherit !important; }
+body.elementor-kit-67 .elementor-8411 h3.elementor-heading-title a:hover { color: var(--vg-naranja) !important; }
+body.elementor-kit-67 .elementor-8411 .elementor-icon-list-text { color: var(--vg-suave) !important; font-size: 13.5px !important; font-weight: 400 !important; }
+body.elementor-kit-67 .elementor-8411 .elementor-icon-list-icon svg { fill: var(--vg-suave) !important; }
+body.elementor-kit-67 .elementor-8411 .elementor-element-08e6961 { padding: 4px 20px 20px !important; --padding-left: 20px; --padding-right: 20px; --padding-bottom: 20px; }
+body.elementor-kit-67 .elementor-8411 .price { color: var(--vg-tinta) !important; font-size: 22px !important; font-weight: 900 !important; letter-spacing: -0.01em; }
+body.elementor-kit-67 .elementor-8411 .price * { color: inherit !important; }
+body.elementor-kit-67 .elementor-8411 .price del { color: var(--vg-suave) !important; font-weight: 400 !important; font-size: 15px; }
+body.elementor-kit-67 .elementor-8411 .price ins { text-decoration: none; color: var(--vg-naranja) !important; }
+body.elementor-kit-67 .elementor-8411 .price small, body.elementor-kit-67 .elementor-8411 .price .woocommerce-price-suffix { font-size: 12px !important; font-weight: 400 !important; color: var(--vg-suave) !important; margin-left: 2px; }
+body.elementor-kit-67 .elementor-8411 .tour-bandera img { width: 18px !important; height: 18px !important; border-radius: 50%; object-fit: cover; }
+body.elementor-kit-67 .elementor-8411 .elementor-button { width: 100%; justify-content: center; }
+/* rejilla con más aire */
+body.elementor-kit-67 .elementor-widget-loop-grid .elementor-loop-container { --grid-column-gap: 28px !important; --grid-row-gap: 32px !important; gap: 32px 28px !important; }
+
+/* ================= fichas de artículo del blog ================= */
+body.elementor-kit-67 .e-loop-item:not(.elementor-8411) {
+  border-radius: 16px; overflow: hidden; background: #fff; border: 1px solid var(--vg-linea);
+  box-shadow: var(--vg-sombra); transition: transform .25s ease, box-shadow .25s ease;
+}
+body.elementor-kit-67 .e-loop-item:not(.elementor-8411):hover { transform: translateY(-4px); box-shadow: var(--vg-sombra-alta); }
+body.elementor-kit-67 .e-loop-item:not(.elementor-8411) img { aspect-ratio: 16 / 10; object-fit: cover; width: 100%; border-radius: 0 !important; }
+body.elementor-kit-67 .e-loop-item:not(.elementor-8411) h3.elementor-heading-title { font-size: 18px !important; line-height: 1.35 !important; }
+
+/* ================= secciones ================= */
+/* fondos grises del original: arena muy suave */
+body.elementor-kit-67 [data-elementor-type="wp-page"] > .e-con:nth-of-type(even):not([style*="background-image"]),
+body.elementor-kit-67 .elementor-location-archive > .e-con:nth-of-type(even) { background-color: transparent; }
+.elementor-70 .elementor-element.elementor-element-19fd49d { background-color: var(--vg-arena) !important; }
+.elementor-70 .elementor-element-19fd49d img { filter: saturate(.9); }
+.elementor-70 .elementor-element-19fd49d .elementor-heading-title { color: var(--vg-tinta) !important; font-size: 15px !important; letter-spacing: .06em; text-transform: uppercase; }
+/* imágenes de contenido con esquinas suaves */
+body.elementor-kit-67 [data-elementor-type="wp-page"] .elementor-widget-image:not(.elementor-8411 *) img,
+body.elementor-kit-67 .elementor-location-single .elementor-widget-image img { border-radius: 14px; }
+body.elementor-kit-67 .elementor-location-header .elementor-widget-image img,
+body.elementor-kit-67 .elementor-location-footer .elementor-widget-image img { border-radius: 0 !important; }
+/* listas con iconos: icono naranja */
+body.elementor-kit-67 .elementor-location-single .elementor-icon-list-icon svg,
+body.elementor-kit-67 [data-elementor-type="wp-page"] .elementor-icon-list-icon svg { fill: var(--vg-marca); }
+
+/* ================= ficha de producto (tour) ================= */
+body.single-product .elementor-location-single h1.elementor-heading-title { color: var(--vg-tinta) !important; font-size: clamp(30px, 3.4vw, 44px) !important; }
+body.single-product .elementor-location-single h3.elementor-heading-title { font-size: 24px !important; color: var(--vg-tinta) !important; position: relative; padding-bottom: 10px; }
+body.single-product .elementor-location-single h3.elementor-heading-title::after { content: ""; position: absolute; left: 0; bottom: 0; width: 36px; height: 3px; border-radius: 3px; background: var(--vg-marca); }
+body.single-product .elementor-location-single h4.elementor-heading-title { color: var(--vg-naranja) !important; }
+/* datos del tour (duración, lugar, guía…): texto legible en tinta, icono naranja */
+body.single-product .elementor-location-single .elementor-icon-list-text { color: var(--vg-tinta) !important; }
+body.single-product .elementor-location-single .elementor-icon-list-icon svg, body.single-product .elementor-location-single .elementor-icon-list-icon i { fill: var(--vg-naranja) !important; color: var(--vg-naranja) !important; }
+body.single-product .elementor-location-single .elementor-widget-text-editor { font-size: 16.5px; }
+body.single-product .elementor-location-single .elementor-widget-image img,
+body.single-product .elementor-location-single .elementor-widget-image-gallery img,
+body.single-product .elementor-location-single .gallery img { border-radius: 14px !important; }
+/* preguntas frecuentes */
+body.elementor-kit-67 .elementor-accordion .elementor-accordion-item, body.elementor-kit-67 .e-n-accordion-item {
+  border: 1px solid var(--vg-linea) !important; border-radius: 12px !important; overflow: hidden; margin-bottom: 10px; background: #fff;
+}
+body.elementor-kit-67 .elementor-accordion .elementor-tab-title, body.elementor-kit-67 .e-n-accordion-item-title {
+  background: #fff !important; color: var(--vg-tinta) !important; font-weight: 700 !important; padding: 16px 20px !important; border: 0 !important;
+}
+body.elementor-kit-67 .elementor-accordion .elementor-tab-title a, body.elementor-kit-67 .e-n-accordion-item-title-text { color: var(--vg-tinta) !important; }
+body.elementor-kit-67 .elementor-accordion .elementor-tab-content { border-top: 1px solid var(--vg-linea) !important; color: var(--vg-texto); }
+
+/* ================= artículos del blog ================= */
+body.single-post .elementor-location-single h1.elementor-heading-title { color: var(--vg-tinta) !important; font-size: clamp(32px, 4vw, 52px) !important; }
+body.single-post .elementor-location-single h2.elementor-heading-title, body.single-post .elementor-location-single .elementor-widget-text-editor h2 { font-size: 28px !important; margin-top: 8px; }
+body.single-post .elementor-location-single .elementor-widget-text-editor, body.single-post .elementor-location-single .elementor-widget-text-editor p { font-size: 17.5px; line-height: 1.75; }
+
+/* ================= pie: azul marino ================= */
+body.elementor-kit-67 .elementor-location-footer, body.elementor-kit-67 .elementor-location-footer .e-con { background-color: var(--vg-tinta) !important; }
+body.elementor-kit-67 .elementor-location-footer > .e-con:first-child { background-color: #0F2C42 !important; border-bottom: 1px solid rgba(255, 255, 255, .08); }
+body.elementor-kit-67 .elementor-location-footer .elementor-heading-title,
+body.elementor-kit-67 .elementor-location-footer h2, body.elementor-kit-67 .elementor-location-footer h3 { color: #fff !important; font-size: 15px !important; letter-spacing: .06em; text-transform: uppercase; font-weight: 700 !important; }
+body.elementor-kit-67 .elementor-location-footer p, body.elementor-kit-67 .elementor-location-footer span,
+body.elementor-kit-67 .elementor-location-footer a, body.elementor-kit-67 .elementor-location-footer li,
+body.elementor-kit-67 .elementor-location-footer .elementor-widget-text-editor { color: #B9C7D3 !important; }
+body.elementor-kit-67 .elementor-location-footer a:hover, body.elementor-kit-67 .elementor-location-footer a:hover span { color: #FFB27A !important; }
+body.elementor-kit-67 .elementor-location-footer .elementor-icon-list-icon svg { fill: #FFB27A !important; }
+body.elementor-kit-67 .elementor-location-footer .elementor-social-icon { background-color: rgba(255, 255, 255, .08) !important; border-radius: 50% !important; }
+body.elementor-kit-67 .elementor-location-footer .elementor-social-icon svg { fill: #fff !important; }
+body.elementor-kit-67 .elementor-location-footer .elementor-social-icon:hover { background-color: var(--vg-naranja) !important; }
+/* logotipo del pie en blanco; los sellos (Turisme, Unión Europea, socios) sobre tarjeta blanca para que se lean */
+body.elementor-kit-67 .elementor-location-footer .elementor-widget-image img[src*="valencia_go-svg"] { filter: brightness(0) invert(1); }
+body.elementor-kit-67 .elementor-location-footer .elementor-widget-image img:not([src*="valencia_go"]) { background: #fff; padding: 8px; border-radius: 10px !important; box-sizing: content-box; }
+body.elementor-kit-67 .elementor-location-footer .elementor-divider-separator { border-color: rgba(255, 255, 255, .12) !important; }
+
+/* ================= aviso de cookies ================= */
+body.elementor-kit-67 .cmplz-cookiebanner { border-radius: 16px !important; box-shadow: var(--vg-sombra-alta) !important; border: 1px solid var(--vg-linea) !important; font-family: "Lato", sans-serif !important; }
+body.elementor-kit-67 .cmplz-cookiebanner .cmplz-title { color: var(--vg-tinta) !important; font-weight: 900 !important; }
+body.elementor-kit-67 .cmplz-cookiebanner .cmplz-btn { border-radius: 10px !important; font-weight: 700 !important; }
+body.elementor-kit-67 .cmplz-cookiebanner .cmplz-btn.cmplz-accept { background: var(--vg-naranja) !important; border-color: var(--vg-naranja) !important; color: #fff !important; }
+body.elementor-kit-67 .cmplz-cookiebanner .cmplz-btn.cmplz-deny, body.elementor-kit-67 .cmplz-cookiebanner .cmplz-btn.cmplz-view-preferences,
+body.elementor-kit-67 .cmplz-cookiebanner .cmplz-btn.cmplz-save-preferences { background: #fff !important; border: 1px solid var(--vg-linea) !important; color: var(--vg-tinta) !important; }
+
+/* ================= móvil ================= */
+@media (max-width: 767px) {
+  .elementor-70 .elementor-element.elementor-element-dff3c28 { --min-height: 72vh; }
+  .elementor-70 .elementor-element-b47feba, .elementor-70 .elementor-element-b47feba p { font-size: 17px !important; }
+  body.elementor-kit-67 .elementor-location-header .vgo-banner { font-size: 12px; }
+  body.elementor-kit-67 .elementor-button { padding: 12px 18px !important; font-size: 14.5px !important; }
+  body.elementor-kit-67 .elementor-location-header .elementor-button { padding: 8px !important; }
+  body.elementor-kit-67 .elementor-widget-loop-grid .elementor-loop-container { gap: 20px !important; }
+  body.single-post .elementor-location-single .elementor-widget-text-editor, body.single-post .elementor-location-single .elementor-widget-text-editor p { font-size: 17px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body.elementor-kit-67 .e-loop-item, body.elementor-kit-67 .e-loop-item img, body.elementor-kit-67 .elementor-button { transition: none !important; transform: none !important; }
+}
