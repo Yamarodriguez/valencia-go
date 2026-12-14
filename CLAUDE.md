@@ -206,8 +206,28 @@ traducidas): antes de la Fase 7 hay que repetir la cadena de datos.
 - Hecho Fase 0 (5-10-2026, 83b72f8); Fase 1 (5-10-2026, ec93a15…a313e80);
   Fase 2 (6-10-2026, 7acd4ab…c3a9c3f): 1.020 páginas, todo a 0.
 - Fases 5 y 6 y preparación de la 7: 6-10-2026 (ver arriba).
-- La copia es del 6-10-2026 (01:30-03:00), posterior a la última modificación
-  de la web vieja según su mapa (5-10 09:45).
+- La copia es del 14-12-2026 (cadena de datos repetida entera, d7d0700):
+  1.050 páginas. Entraron 35 nuevas (7 en 5 idiomas: Halloween ×2, Design
+  Fest, media maratón, naranjas, Wannanow y la excursión de cata al
+  atardecer en Requena); salieron 5 (vendimia en Requena, 404 en vivo; su
+  HTML se guardó en D:\web\valenciaandgo\retiradas-2026-12, fuera de Git).
+  Las 5 `/tours/` nuevas del mapa son 301 en vivo y ya estaban en
+  _redirects. `todo` y `todo:visual --rapido` a 0. Comparada con la web en
+  vivo: título, descripción, canonical y H1 iguales en las 1.050; difiere
+  el bloque "Otros tours" (sale al azar en cada carga) y /tours-valencia/,
+  cuyas secciones finales LiteSpeed no pinta en la versión con caché (en la
+  limpia sí están).
+- OJO al repetir la cadena: `npm run recursos` borra lo que ninguna página
+  enlaza; los 3 ficheros que Elementor pide al abrir el menú (dialog.min.css,
+  lightbox.min.css, share-link.min.js) van ahora en scripts/extra-recursos.txt
+  para que montar los baje y no se borren.
+- GitHub no admite ficheros de más de 100 MB (rechaza la subida entera). El
+  vídeo 2026/10/Media-Maraton-Que-Hacer.mp4 venía con 121 MB (móvil, 60 fps,
+  18 Mb/s) y se recomprimió a 30 MB sin diferencia visible:
+  `ffmpeg -i X -c:v libx264 -preset slow -crf 26 -r 30 -pix_fmt yuv420p
+  -c:a aac -b:a 128k -movflags +faststart Y`. El original está en
+  D:\web\valenciaandgo\originales-grandes (fuera de Git). Si se vuelve a
+  bajar la web, antes de guardar: `find public referencia -size +95M`.
 - Pendiente del propietario: visto bueno a la web de pruebas; fallos del
   original "pendientes" (shortcodes de Turitop en los packs, 17 enlaces
   rotos, contraste); qué hacer con los 8 packs (carrito); correo de avisos en

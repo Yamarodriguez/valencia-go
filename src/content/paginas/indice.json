@@ -1748,6 +1748,25 @@
   "titulo": "The 9 key elements of the Fallas in Valencia"
  },
  {
+  "ruta": "/en/a-halloween-for-the-whole-family-things-to-do-with-children-in-valencia/",
+  "tipo": "traducida-entrada",
+  "idioma": "en-gb",
+  "html": {
+   "lang": "en-GB"
+  },
+  "body": {
+   "data-cmplz": "1",
+   "class": "wp-singular post-template-default single single-post postid-17973 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master theme-hello-elementor woocommerce-no-js translatepress-en_GB hello-elementor-default elementor-default elementor-kit-67 elementor-page elementor-page-17973 elementor-page-8657"
+  },
+  "cabeceraId": "10365",
+  "pieId": "8452",
+  "postId": 17973,
+  "doctype": "<!doctype html>",
+  "tras": 70,
+  "nombre": "en--a-halloween-for-the-whole-family-things-to-do-with-children-in-valencia",
+  "titulo": "Where to watch the total solar eclipse of 2026 in Valencia"
+ },
+ {
   "ruta": "/en/a-media-lumbre-why-you-should-visit-this-unique-exhibition-at-ivam/",
   "tipo": "traducida-entrada",
   "idioma": "en-gb",
@@ -3686,25 +3705,6 @@
   "titulo": "San José Caves from Valencia | Coves de Sant Josep"
  },
  {
-  "ruta": "/en/excursions/excursions-the-requena-grape-harvest-experience/",
-  "tipo": "traducida-producto",
-  "idioma": "en-gb",
-  "html": {
-   "lang": "en-GB"
-  },
-  "body": {
-   "data-cmplz": "1",
-   "class": "wp-singular product-template-default single single-product postid-17348 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master theme-hello-elementor woocommerce woocommerce-page woocommerce-no-js translatepress-en_GB hello-elementor-default elementor-default elementor-template-full-width elementor-kit-67 elementor-page elementor-page-17348 elementor-page-11179"
-  },
-  "cabeceraId": "10365",
-  "pieId": "8452",
-  "postId": 17348,
-  "doctype": "<!doctype html>",
-  "tras": 70,
-  "nombre": "en--excursions--excursions-the-requena-grape-harvest-experience",
-  "titulo": "Grape harvest experience in Requena with brunch | Valencia &amp; Go"
- },
- {
   "ruta": "/en/excursions/fallero-artists-workshop/",
   "tipo": "traducida-producto",
   "idioma": "en-gb",
@@ -3892,7 +3892,7 @@
   "doctype": "<!doctype html>",
   "tras": 70,
   "nombre": "en--excursions--san-jose-caves-and-salto-de-la-novia-excursion",
-  "titulo": "The San José Caves and Salto de la Novia from Valencia"
+  "titulo": "San José Caves and Salto de la Novia from Valencia | Valencia&amp;Go"
  },
  {
   "ruta": "/en/excursions/snowy-getaway-from-valencia/",
@@ -3914,6 +3914,25 @@
   "titulo": "A snow break from Valencia | Sledging and a village"
  },
  {
+  "ruta": "/en/excursions/sunset-wine-tasting-excursions-in-requena/",
+  "tipo": "traducida-producto",
+  "idioma": "en-gb",
+  "html": {
+   "lang": "en-GB"
+  },
+  "body": {
+   "data-cmplz": "1",
+   "class": "wp-singular product-template-default single single-product postid-17348 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master theme-hello-elementor woocommerce woocommerce-page woocommerce-no-js translatepress-en_GB hello-elementor-default elementor-default elementor-template-full-width elementor-kit-67 elementor-page elementor-page-17348 elementor-page-11179"
+  },
+  "cabeceraId": "10365",
+  "pieId": "8452",
+  "postId": 17348,
+  "doctype": "<!doctype html>",
+  "tras": 70,
+  "nombre": "en--excursions--sunset-wine-tasting-excursions-in-requena",
+  "titulo": "Wine tasting at sunset in Requena | Valencia &amp; Go"
+ },
+ {
   "ruta": "/en/excursions/utiel-requena-wines-cheese-tasting-excursions/",
   "tipo": "traducida-producto",
   "idioma": "en-gb",
@@ -3930,7 +3949,7 @@
   "doctype": "<!doctype html>",
   "tras": 70,
   "nombre": "en--excursions--utiel-requena-wines-cheese-tasting-excursions",
-  "titulo": "Cheese and wine tasting in Utiel-Requena"
+  "titulo": "Cheese and wine tasting in Utiel-Requena | Valencia&amp;Go"
  },
  {
   "ruta": "/en/excursions/visit-sagunto-roman-empire/",
@@ -4275,6 +4294,25 @@
   "titulo": "Where to watch the total solar eclipse of 2026 in Valencia"
  },
  {
+  "ruta": "/en/orange-season-in-valencia-when-it-takes-place-and-how-to-experience-it-to-the-full/",
+  "tipo": "traducida-entrada",
+  "idioma": "en-gb",
+  "html": {
+   "lang": "en-GB"
+  },
+  "body": {
+   "data-cmplz": "1",
+   "class": "wp-singular post-template-default single single-post postid-18056 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master theme-hello-elementor woocommerce-no-js translatepress-en_GB hello-elementor-default elementor-default elementor-kit-67 elementor-page elementor-page-18056 elementor-page-8657"
+  },
+  "cabeceraId": "10365",
+  "pieId": "8452",
+  "postId": 18056,
+  "doctype": "<!doctype html>",
+  "tras": 70,
+  "nombre": "en--orange-season-in-valencia-when-it-takes-place-and-how-to-experience-it-to-the-full",
+  "titulo": "Orange season in Valencia: when it takes place and where to experience it"
+ },
+ {
   "ruta": "/en/our-vehicles/",
   "tipo": "traducida-pagina",
   "idioma": "en-gb",
@@ -4617,6 +4655,25 @@
   "titulo": "Where to watch the total solar eclipse of 2026 in Valencia"
  },
  {
+  "ruta": "/en/things-to-do-in-valencia-for-halloween-2026-different-ideas-for-a-spooky-weekend/",
+  "tipo": "traducida-entrada",
+  "idioma": "en-gb",
+  "html": {
+   "lang": "en-GB"
+  },
+  "body": {
+   "data-cmplz": "1",
+   "class": "wp-singular post-template-default single single-post postid-17949 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master theme-hello-elementor woocommerce-no-js translatepress-en_GB hello-elementor-default elementor-default elementor-kit-67 elementor-page elementor-page-17949 elementor-page-8657"
+  },
+  "cabeceraId": "10365",
+  "pieId": "8452",
+  "postId": 17949,
+  "doctype": "<!doctype html>",
+  "tras": 70,
+  "nombre": "en--things-to-do-in-valencia-for-halloween-2026-different-ideas-for-a-spooky-weekend",
+  "titulo": "Where to watch the total solar eclipse of 2026 in Valencia"
+ },
+ {
   "ruta": "/en/things-to-do-in-valencia-in-october-2026-plans-for-enjoying-the-city-this-autumn/",
   "tipo": "traducida-entrada",
   "idioma": "en-gb",
@@ -4750,6 +4807,25 @@
   "titulo": "Valencia Cathedral: the Holy Chalice and the Miguelete"
  },
  {
+  "ruta": "/en/valencia-design-fest-2026-design-creativity-and-culture-throughout-the-city/",
+  "tipo": "traducida-entrada",
+  "idioma": "en-gb",
+  "html": {
+   "lang": "en-GB"
+  },
+  "body": {
+   "data-cmplz": "1",
+   "class": "wp-singular post-template-default single single-post postid-17825 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master theme-hello-elementor woocommerce-no-js translatepress-en_GB hello-elementor-default elementor-default elementor-kit-67 elementor-page elementor-page-17825 elementor-page-8657"
+  },
+  "cabeceraId": "10365",
+  "pieId": "8452",
+  "postId": 17825,
+  "doctype": "<!doctype html>",
+  "tras": 70,
+  "nombre": "en--valencia-design-fest-2026-design-creativity-and-culture-throughout-the-city",
+  "titulo": "Where to watch the total solar eclipse of 2026 in Valencia"
+ },
+ {
   "ruta": "/en/valencia-easter-week-plans/",
   "tipo": "traducida-entrada",
   "idioma": "en-gb",
@@ -4786,6 +4862,25 @@
   "tras": 70,
   "nombre": "en--valencia-gay-games-2026",
   "titulo": "Valencia 2026 Gay Games: dates, programme and guide"
+ },
+ {
+  "ruta": "/en/valencia-half-marathon-weekend-what-to-do-if-youre-not-running/",
+  "tipo": "traducida-entrada",
+  "idioma": "en-gb",
+  "html": {
+   "lang": "en-GB"
+  },
+  "body": {
+   "data-cmplz": "1",
+   "class": "wp-singular post-template-default single single-post postid-18035 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master theme-hello-elementor woocommerce-no-js translatepress-en_GB hello-elementor-default elementor-default elementor-kit-67 elementor-page elementor-page-18035 elementor-page-8657"
+  },
+  "cabeceraId": "10365",
+  "pieId": "8452",
+  "postId": 18035,
+  "doctype": "<!doctype html>",
+  "tras": 70,
+  "nombre": "en--valencia-half-marathon-weekend-what-to-do-if-youre-not-running",
+  "titulo": "Valencia Half Marathon 2026: what to do if you’re not running %"
  },
  {
   "ruta": "/en/valencia-summer/",
@@ -4899,7 +4994,7 @@
   "doctype": "<!doctype html>",
   "tras": 70,
   "nombre": "en--valencia-tours--city-of-arts-and-sciences-tour",
-  "titulo": "Guided tour of the City of Arts and Sciences"
+  "titulo": "Tour of the City of Arts and Sciences | Valencia&amp;Go"
  },
  {
   "ruta": "/en/valencia-tours/fallas-in-valencia-in-march/",
@@ -4918,7 +5013,7 @@
   "doctype": "<!doctype html>",
   "tras": 70,
   "nombre": "en--valencia-tours--fallas-in-valencia-in-march",
-  "titulo": "Valencia Fallas Tour with an official guide"
+  "titulo": "Valencia Fallas Tour with an official guide | Valencia&amp;Go"
  },
  {
   "ruta": "/en/valencia-tours/gymkhana-around-valencia/",
@@ -5051,7 +5146,7 @@
   "doctype": "<!doctype html>",
   "tras": 70,
   "nombre": "en--valencia-tours--ruta-seda-valencia-lonja-entrada",
-  "titulo": "Silk Road tour in Valencia, including entry to the Lonja"
+  "titulo": "Silk Road Tour in Valencia with entry to the Lonja | Valencia&amp;Go"
  },
  {
   "ruta": "/en/valencia-tours/tapas-tour-of-valencia/",
@@ -5242,6 +5337,25 @@
   "tras": 70,
   "nombre": "en--visit-utiel-requena",
   "titulo": "Visiting Utiel-Requena: the home of Valencian wine"
+ },
+ {
+  "ruta": "/en/wannanow-the-new-app-for-finding-out-what-to-do-in-valencia-in-real-time/",
+  "tipo": "traducida-entrada",
+  "idioma": "en-gb",
+  "html": {
+   "lang": "en-GB"
+  },
+  "body": {
+   "data-cmplz": "1",
+   "class": "wp-singular post-template-default single single-post postid-18104 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master theme-hello-elementor woocommerce-no-js translatepress-en_GB hello-elementor-default elementor-default elementor-kit-67 elementor-page elementor-page-18104 elementor-page-8657"
+  },
+  "cabeceraId": "10365",
+  "pieId": "8452",
+  "postId": 18104,
+  "doctype": "<!doctype html>",
+  "tras": 70,
+  "nombre": "en--wannanow-the-new-app-for-finding-out-what-to-do-in-valencia-in-real-time",
+  "titulo": "WannaNow: the new app for finding things to do in Valencia"
  },
  {
   "ruta": "/en/what-is-horchata-a-valencian-summer-drink/",
@@ -5925,7 +6039,7 @@
   "doctype": "<!doctype html>",
   "tras": 70,
   "nombre": "excursiones--excursion-cuevas-de-san-jose-salto-de-la-novia",
-  "titulo": "Cuevas de San José y Salto de la Novia desde Valencia"
+  "titulo": "Cuevas de San José y Salto de la Novia desde Valencia | Valencia&amp;Go"
  },
  {
   "ruta": "/excursiones/excursion-denia-castillo-cueva-de-las-calaveras/",
@@ -6020,10 +6134,10 @@
   "doctype": "<!doctype html>",
   "tras": 70,
   "nombre": "excursiones--excursiones-cata-quesos-vinos-utiel-requena",
-  "titulo": "Cata de quesos y vinos en Utiel-Requena"
+  "titulo": "Cata de quesos y vinos en Utiel-Requena | Valencia&amp;Go"
  },
  {
-  "ruta": "/excursiones/excursiones-experiencia-vendimia-requena/",
+  "ruta": "/excursiones/excursiones-cata-vinos-atardecer-requena/",
   "tipo": "producto",
   "idioma": "es-es",
   "html": {
@@ -6038,8 +6152,8 @@
   "postId": 17348,
   "doctype": "<!doctype html>",
   "tras": 70,
-  "nombre": "excursiones--excursiones-experiencia-vendimia-requena",
-  "titulo": "Experiencia de vendimia en Requena con brunch | Valencia &amp; Go"
+  "nombre": "excursiones--excursiones-cata-vinos-atardecer-requena",
+  "titulo": "Cata de vinos al atardecer en Requena | Valencia &amp; Go"
  },
  {
   "ruta": "/excursiones/page/2/",
@@ -6249,6 +6363,25 @@
   "tras": 70,
   "nombre": "festival-far-valencia",
   "titulo": "València: bandas, cultura y el nuevo festival FAR València"
+ },
+ {
+  "ruta": "/fin-de-semana-de-la-media-maraton-en-valencia-que-hacer-si-no-corres/",
+  "tipo": "entrada",
+  "idioma": "es-es",
+  "html": {
+   "lang": "es-ES"
+  },
+  "body": {
+   "data-cmplz": "1",
+   "class": "wp-singular post-template-default single single-post postid-18035 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master theme-hello-elementor woocommerce-no-js translatepress-es_ES hello-elementor-default elementor-default elementor-kit-67 elementor-page elementor-page-18035 elementor-page-8657"
+  },
+  "cabeceraId": "10365",
+  "pieId": "8452",
+  "postId": 18035,
+  "doctype": "<!doctype html>",
+  "tras": 70,
+  "nombre": "fin-de-semana-de-la-media-maraton-en-valencia-que-hacer-si-no-corres",
+  "titulo": "Media Maratón Valencia 2026: qué hacer si no corres %"
  },
  {
   "ruta": "/fr/",
@@ -7407,7 +7540,7 @@
   "doctype": "<!doctype html>",
   "tras": 70,
   "nombre": "fr--categorie--ce-quil-faut-voir--page--2",
-  "titulo": "À voir - Page 2 sur 2 - Valencia&amp;Go"
+  "titulo": "Archives des choses à voir - Page 2 sur 2 - Valencia&amp;Go"
  },
  {
   "ruta": "/fr/categorie/conseils-de-vie/",
@@ -8243,7 +8376,7 @@
   "doctype": "<!doctype html>",
   "tras": 70,
   "nombre": "fr--excursions--excursion-aux-grottes-de-san-jose-et-au-salto-de-la-novia",
-  "titulo": "Les grottes de San José et le Salto de la Novia au départ de Valence"
+  "titulo": "Les grottes de San José et le Salto de la Novia au départ de Valence | Valencia&amp;Go"
  },
  {
   "ruta": "/fr/excursions/excursion-aux-grottes-de-san-jose/",
@@ -8322,7 +8455,7 @@
   "titulo": "Excursion en bateau à l'île de Tabarca au départ de Valence"
  },
  {
-  "ruta": "/fr/excursions/excursions-et-experience-des-vendanges-a-requena/",
+  "ruta": "/fr/excursions/excursions-degustations-de-vins-coucher-de-soleil-a-requena/",
   "tipo": "traducida-producto",
   "idioma": "fr-fr",
   "html": {
@@ -8337,8 +8470,8 @@
   "postId": 17348,
   "doctype": "<!doctype html>",
   "tras": 70,
-  "nombre": "fr--excursions--excursions-et-experience-des-vendanges-a-requena",
-  "titulo": "Expérience de vendanges à Requena avec brunch | Valencia &amp; Go"
+  "nombre": "fr--excursions--excursions-degustations-de-vins-coucher-de-soleil-a-requena",
+  "titulo": "Dégustation de vins au coucher du soleil à Requena | Valencia &amp; Go"
  },
  {
   "ruta": "/fr/excursions/journee-complete-a-terra-mitica/",
@@ -8452,7 +8585,7 @@
   "doctype": "<!doctype html>",
   "tras": 70,
   "nombre": "fr--excursions--utiel-requena-wines-cheese-tasting-excursions",
-  "titulo": "Dégustation de fromages et de vins à Utiel-Requena"
+  "titulo": "Dégustation de fromages et de vins à Utiel-Requena | Valencia&amp;Go"
  },
  {
   "ruta": "/fr/excursions/visite-de-lempire-romain-de-sagunto/",
@@ -8719,6 +8852,25 @@
   "tras": 70,
   "nombre": "fr--la-nuit-de-la-saint-jean",
   "titulo": "La nuit de la Saint-Jean : origines et rituels"
+ },
+ {
+  "ruta": "/fr/la-saison-des-oranges-a-valence-quand-a-t-elle-lieu-et-comment-en-profiter-pleinement/",
+  "tipo": "traducida-entrada",
+  "idioma": "fr-fr",
+  "html": {
+   "lang": "fr-FR"
+  },
+  "body": {
+   "data-cmplz": "1",
+   "class": "wp-singular post-template-default single single-post postid-18056 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master theme-hello-elementor woocommerce-no-js translatepress-fr_FR hello-elementor-default elementor-default elementor-kit-67 elementor-page elementor-page-18056 elementor-page-8657"
+  },
+  "cabeceraId": "10365",
+  "pieId": "8452",
+  "postId": 18056,
+  "doctype": "<!doctype html>",
+  "tras": 70,
+  "nombre": "fr--la-saison-des-oranges-a-valence-quand-a-t-elle-lieu-et-comment-en-profiter-pleinement",
+  "titulo": "La saison des oranges à Valence : quand a-t-elle lieu et où la découvrir ?"
  },
  {
   "ruta": "/fr/la-tomatina-de-bunol-une-histoire-vraie/",
@@ -9405,6 +9557,25 @@
   "titulo": "Que faire à Valence avec des enfants ? | Valencia&amp;Go Blog"
  },
  {
+  "ruta": "/fr/que-faire-a-valence-pour-halloween-2026-des-idees-originales-pour-passer-un-week-end-effrayant/",
+  "tipo": "traducida-entrada",
+  "idioma": "fr-fr",
+  "html": {
+   "lang": "fr-FR"
+  },
+  "body": {
+   "data-cmplz": "1",
+   "class": "wp-singular post-template-default single single-post postid-17949 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master theme-hello-elementor woocommerce-no-js translatepress-fr_FR hello-elementor-default elementor-default elementor-kit-67 elementor-page elementor-page-17949 elementor-page-8657"
+  },
+  "cabeceraId": "10365",
+  "pieId": "8452",
+  "postId": 17949,
+  "doctype": "<!doctype html>",
+  "tras": 70,
+  "nombre": "fr--que-faire-a-valence-pour-halloween-2026-des-idees-originales-pour-passer-un-week-end-effrayant",
+  "titulo": "Où observer l'éclipse solaire totale de 2026 à Valence"
+ },
+ {
   "ruta": "/fr/quest-ce-que-lhorchata-une-boisson-dete-valencienne/",
   "tipo": "traducida-entrada",
   "idioma": "fr-fr",
@@ -9630,7 +9801,7 @@
   "doctype": "<!doctype html>",
   "tras": 70,
   "nombre": "fr--tours-de-valence--fallas-a-valence-en-mars",
-  "titulo": "Visite guidée des Fallas de Valence avec un guide officiel"
+  "titulo": "Visite guidée des Fallas de Valence avec un guide officiel | Valencia&amp;Go"
  },
  {
   "ruta": "/fr/tours-de-valence/gymkhana-autour-de-valence/",
@@ -9744,7 +9915,7 @@
   "doctype": "<!doctype html>",
   "tras": 70,
   "nombre": "fr--tours-de-valence--ruta-seda-valencia-lonja-entrada",
-  "titulo": "Circuit de la Route de la Soie à Valence avec entrée à la Lonja"
+  "titulo": "La Route de la Soie à Valence avec entrée à la Lonja | Valencia&amp;Go"
  },
  {
   "ruta": "/fr/tours-de-valence/tours-valencia-degustation-de-tapas-visite-vermouth/",
@@ -9782,7 +9953,7 @@
   "doctype": "<!doctype html>",
   "tras": 70,
   "nombre": "fr--tours-de-valence--visite-de-la-cite-des-arts-et-des-sciences",
-  "titulo": "Visite guidée de la Cité des Arts et des Sciences"
+  "titulo": "Visite guidée de la Cité des Arts et des Sciences | Valencia&amp;Go"
  },
  {
   "ruta": "/fr/tours-de-valence/visite-de-la-creche-speciale-noel/",
@@ -9937,6 +10108,25 @@
   "titulo": "La nuit de la Saint-Jean à Valence : traditions et rituels"
  },
  {
+  "ruta": "/fr/un-halloween-pour-toute-la-famille-que-faire-avec-les-enfants-a-valence/",
+  "tipo": "traducida-entrada",
+  "idioma": "fr-fr",
+  "html": {
+   "lang": "fr-FR"
+  },
+  "body": {
+   "data-cmplz": "1",
+   "class": "wp-singular post-template-default single single-post postid-17973 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master theme-hello-elementor woocommerce-no-js translatepress-fr_FR hello-elementor-default elementor-default elementor-kit-67 elementor-page elementor-page-17973 elementor-page-8657"
+  },
+  "cabeceraId": "10365",
+  "pieId": "8452",
+  "postId": 17973,
+  "doctype": "<!doctype html>",
+  "tras": 70,
+  "nombre": "fr--un-halloween-pour-toute-la-famille-que-faire-avec-les-enfants-a-valence",
+  "titulo": "Où observer l'éclipse solaire totale de 2026 à Valence"
+ },
+ {
   "ruta": "/fr/valence-ete/",
   "tipo": "traducida-entrada",
   "idioma": "fr-fr",
@@ -9973,6 +10163,25 @@
   "tras": 70,
   "nombre": "fr--valencia-august-plans",
   "titulo": "Que faire à Valence en août : 8 idées d'activités pour échapper à la chaleur"
+ },
+ {
+  "ruta": "/fr/valencia-design-fest-2026-design-creativite-et-culture-dans-toute-la-ville/",
+  "tipo": "traducida-entrada",
+  "idioma": "fr-fr",
+  "html": {
+   "lang": "fr-FR"
+  },
+  "body": {
+   "data-cmplz": "1",
+   "class": "wp-singular post-template-default single single-post postid-17825 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master theme-hello-elementor woocommerce-no-js translatepress-fr_FR hello-elementor-default elementor-default elementor-kit-67 elementor-page elementor-page-17825 elementor-page-8657"
+  },
+  "cabeceraId": "10365",
+  "pieId": "8452",
+  "postId": 17825,
+  "doctype": "<!doctype html>",
+  "tras": 70,
+  "nombre": "fr--valencia-design-fest-2026-design-creativite-et-culture-dans-toute-la-ville",
+  "titulo": "Où observer l'éclipse solaire totale de 2026 à Valence"
  },
  {
   "ruta": "/fr/vehicules/",
@@ -10106,6 +10315,44 @@
   "tras": 70,
   "nombre": "fr--vivre-a-valence-las-fallas-vs-vie-quotidienne-en-ville",
   "titulo": "Vivre à Valence : les Fallas et la vie quotidienne"
+ },
+ {
+  "ruta": "/fr/wannanow-la-nouvelle-application-pour-decouvrir-en-temps-reel-ce-quil-y-a-a-faire-a-valence/",
+  "tipo": "traducida-entrada",
+  "idioma": "fr-fr",
+  "html": {
+   "lang": "fr-FR"
+  },
+  "body": {
+   "data-cmplz": "1",
+   "class": "wp-singular post-template-default single single-post postid-18104 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master theme-hello-elementor woocommerce-no-js translatepress-fr_FR hello-elementor-default elementor-default elementor-kit-67 elementor-page elementor-page-18104 elementor-page-8657"
+  },
+  "cabeceraId": "10365",
+  "pieId": "8452",
+  "postId": 18104,
+  "doctype": "<!doctype html>",
+  "tras": 70,
+  "nombre": "fr--wannanow-la-nouvelle-application-pour-decouvrir-en-temps-reel-ce-quil-y-a-a-faire-a-valence",
+  "titulo": "WannaNow : la nouvelle application pour trouver des activités à Valence"
+ },
+ {
+  "ruta": "/fr/week-end-du-semi-marathon-de-valence-que-faire-si-vous-ne-courez-pas/",
+  "tipo": "traducida-entrada",
+  "idioma": "fr-fr",
+  "html": {
+   "lang": "fr-FR"
+  },
+  "body": {
+   "data-cmplz": "1",
+   "class": "wp-singular post-template-default single single-post postid-18035 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master theme-hello-elementor woocommerce-no-js translatepress-fr_FR hello-elementor-default elementor-default elementor-kit-67 elementor-page elementor-page-18035 elementor-page-8657"
+  },
+  "cabeceraId": "10365",
+  "pieId": "8452",
+  "postId": 18035,
+  "doctype": "<!doctype html>",
+  "tras": 70,
+  "nombre": "fr--week-end-du-semi-marathon-de-valence-que-faire-si-vous-ne-courez-pas",
+  "titulo": "Semi-marathon de Valence 2026 : que faire si vous ne courez pas %"
  },
  {
   "ruta": "/fr/xativa/",
@@ -11454,7 +11701,7 @@
   "doctype": "<!doctype html>",
   "tras": 70,
   "nombre": "it--categoria-2--cosa-vedere--pagina--2",
-  "titulo": "Cosa vedere - Pagina 2 di 2 - Valencia&amp;Go"
+  "titulo": "Cosa vedere negli archivi - Pagina 2 di 2 - Valencia&amp;Go"
  },
  {
   "ruta": "/it/categoria-2/cultura-tradizioni/",
@@ -11759,6 +12006,25 @@
   "tras": 70,
   "nombre": "it--cosa-fare-a-valencia-a-giugno",
   "titulo": "Cosa fare a Valencia a giugno: gli appuntamenti del mese"
+ },
+ {
+  "ruta": "/it/cosa-fare-a-valencia-ad-halloween-2026-idee-originali-per-trascorrere-un-weekend-da-brivido/",
+  "tipo": "traducida-entrada",
+  "idioma": "it-it",
+  "html": {
+   "lang": "it-IT"
+  },
+  "body": {
+   "data-cmplz": "1",
+   "class": "wp-singular post-template-default single single-post postid-17949 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master theme-hello-elementor woocommerce-no-js translatepress-it_IT hello-elementor-default elementor-default elementor-kit-67 elementor-page elementor-page-17949 elementor-page-8657"
+  },
+  "cabeceraId": "10365",
+  "pieId": "8452",
+  "postId": 17949,
+  "doctype": "<!doctype html>",
+  "tras": 70,
+  "nombre": "it--cosa-fare-a-valencia-ad-halloween-2026-idee-originali-per-trascorrere-un-weekend-da-brivido",
+  "titulo": "Dove osservare l'eclissi solare totale del 2026 a Valencia"
  },
  {
   "ruta": "/it/cosa-fare-a-valencia-con-i-bambini-10-idee-divertenti-per-tutta-la-famiglia/",
@@ -12366,7 +12632,7 @@
   "doctype": "<!doctype html>",
   "tras": 70,
   "nombre": "it--escursioni--escursione-alle-grotte-di-san-jose-e-al-salto-de-la-novia",
-  "titulo": "Le grotte di San José e il Salto de la Novia da Valencia"
+  "titulo": "Grotte di San José e Salto de la Novia da Valencia | Valencia&amp;Go"
  },
  {
   "ruta": "/it/escursioni/escursione-alle-grotte-di-san-jose/",
@@ -12426,6 +12692,25 @@
   "titulo": "Escursione romantica all'Albufera | Valencia &amp; Go"
  },
  {
+  "ruta": "/it/escursioni/escursioni-degustazioni-di-vino-tramonto-a-requena/",
+  "tipo": "traducida-producto",
+  "idioma": "it-it",
+  "html": {
+   "lang": "it-IT"
+  },
+  "body": {
+   "data-cmplz": "1",
+   "class": "wp-singular product-template-default single single-product postid-17348 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master theme-hello-elementor woocommerce woocommerce-page woocommerce-no-js translatepress-it_IT hello-elementor-default elementor-default elementor-template-full-width elementor-kit-67 elementor-page elementor-page-17348 elementor-page-11179"
+  },
+  "cabeceraId": "10365",
+  "pieId": "8452",
+  "postId": 17348,
+  "doctype": "<!doctype html>",
+  "tras": 70,
+  "nombre": "it--escursioni--escursioni-degustazioni-di-vino-tramonto-a-requena",
+  "titulo": "Degustazione di vini al tramonto a Requena | Valencia &amp; Go"
+ },
+ {
   "ruta": "/it/escursioni/escursioni-di-degustazione-di-vini-utiel-requena/",
   "tipo": "traducida-producto",
   "idioma": "it-it",
@@ -12442,26 +12727,7 @@
   "doctype": "<!doctype html>",
   "tras": 70,
   "nombre": "it--escursioni--escursioni-di-degustazione-di-vini-utiel-requena",
-  "titulo": "Degustazione di formaggi e vini a Utiel-Requena"
- },
- {
-  "ruta": "/it/escursioni/escursioni-esperienza-di-vendemmia-a-requena/",
-  "tipo": "traducida-producto",
-  "idioma": "it-it",
-  "html": {
-   "lang": "it-IT"
-  },
-  "body": {
-   "data-cmplz": "1",
-   "class": "wp-singular product-template-default single single-product postid-17348 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master theme-hello-elementor woocommerce woocommerce-page woocommerce-no-js translatepress-it_IT hello-elementor-default elementor-default elementor-template-full-width elementor-kit-67 elementor-page elementor-page-17348 elementor-page-11179"
-  },
-  "cabeceraId": "10365",
-  "pieId": "8452",
-  "postId": 17348,
-  "doctype": "<!doctype html>",
-  "tras": 70,
-  "nombre": "it--escursioni--escursioni-esperienza-di-vendemmia-a-requena",
-  "titulo": "Esperienza di vendemmia a Requena con brunch | Valencia &amp; Go"
+  "titulo": "Degustazione di formaggi e vini a Utiel-Requena | Valencia&amp;Go"
  },
  {
   "ruta": "/it/escursioni/fuga-innevata-da-valencia/",
@@ -13015,6 +13281,25 @@
   "titulo": "Piani di rinfresco a Valencia: progetti per l'estate"
  },
  {
+  "ruta": "/it/la-stagione-delle-arance-a-valencia-quando-e-e-come-viverla-appieno/",
+  "tipo": "traducida-entrada",
+  "idioma": "it-it",
+  "html": {
+   "lang": "it-IT"
+  },
+  "body": {
+   "data-cmplz": "1",
+   "class": "wp-singular post-template-default single single-post postid-18056 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master theme-hello-elementor woocommerce-no-js translatepress-it_IT hello-elementor-default elementor-default elementor-kit-67 elementor-page elementor-page-18056 elementor-page-8657"
+  },
+  "cabeceraId": "10365",
+  "pieId": "8452",
+  "postId": 18056,
+  "doctype": "<!doctype html>",
+  "tras": 70,
+  "nombre": "it--la-stagione-delle-arance-a-valencia-quando-e-e-come-viverla-appieno",
+  "titulo": "La stagione delle arance a Valencia: quando è e dove viverla"
+ },
+ {
   "ruta": "/it/la-tomatina-di-bunol-una-storia-vera/",
   "tipo": "traducida-entrada",
   "idioma": "it-it",
@@ -13563,7 +13848,7 @@
   "doctype": "<!doctype html>",
   "tras": 70,
   "nombre": "it--tour-di-valencia--fallas-a-valencia-in-marzo",
-  "titulo": "Tour delle Fallas di Valencia con guida ufficiale"
+  "titulo": "Tour delle Fallas di Valencia con guida ufficiale | Valencia&amp;Go"
  },
  {
   "ruta": "/it/tour-di-valencia/gimkana-intorno-a-valencia/",
@@ -13696,7 +13981,7 @@
   "doctype": "<!doctype html>",
   "tras": 70,
   "nombre": "it--tour-di-valencia--ruta-seda-valencia-lonja-entrada",
-  "titulo": "La Via della Seta a Valencia con ingresso alla Lonja"
+  "titulo": "La Via della Seta a Valencia con ingresso alla Lonja | Valencia&amp;Go"
  },
  {
   "ruta": "/it/tour-di-valencia/tour-a-valencia-degustazione-di-vini-carmen/",
@@ -13791,7 +14076,7 @@
   "doctype": "<!doctype html>",
   "tras": 70,
   "nombre": "it--tour-di-valencia--tour-della-citta-delle-arti-e-delle-scienze",
-  "titulo": "Visita guidata alla Città delle Arti e delle Scienze"
+  "titulo": "Tour della Città delle Arti e delle Scienze | Valencia&amp;Go"
  },
  {
   "ruta": "/it/tour-di-valencia/tour-della-valencia-medievale/",
@@ -13908,6 +14193,25 @@
   "titulo": "Trasferirsi a Valencia: 10 cose che nessuno ti dice"
  },
  {
+  "ruta": "/it/un-halloween-per-tutta-la-famiglia-cosa-fare-con-i-bambini-a-valencia/",
+  "tipo": "traducida-entrada",
+  "idioma": "it-it",
+  "html": {
+   "lang": "it-IT"
+  },
+  "body": {
+   "data-cmplz": "1",
+   "class": "wp-singular post-template-default single single-post postid-17973 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master theme-hello-elementor woocommerce-no-js translatepress-it_IT hello-elementor-default elementor-default elementor-kit-67 elementor-page elementor-page-17973 elementor-page-8657"
+  },
+  "cabeceraId": "10365",
+  "pieId": "8452",
+  "postId": 17973,
+  "doctype": "<!doctype html>",
+  "tras": 70,
+  "nombre": "it--un-halloween-per-tutta-la-famiglia-cosa-fare-con-i-bambini-a-valencia",
+  "titulo": "Dove osservare l'eclissi solare totale del 2026 a Valencia"
+ },
+ {
   "ruta": "/it/valencia-agosto-piani/",
   "tipo": "traducida-entrada",
   "idioma": "it-it",
@@ -13925,6 +14229,25 @@
   "tras": 70,
   "nombre": "it--valencia-agosto-piani",
   "titulo": "Cosa fare a Valencia ad agosto: 8 idee per sfuggire al caldo"
+ },
+ {
+  "ruta": "/it/valencia-design-fest-2026-design-creativita-e-cultura-in-tutta-la-citta/",
+  "tipo": "traducida-entrada",
+  "idioma": "it-it",
+  "html": {
+   "lang": "it-IT"
+  },
+  "body": {
+   "data-cmplz": "1",
+   "class": "wp-singular post-template-default single single-post postid-17825 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master theme-hello-elementor woocommerce-no-js translatepress-it_IT hello-elementor-default elementor-default elementor-kit-67 elementor-page elementor-page-17825 elementor-page-8657"
+  },
+  "cabeceraId": "10365",
+  "pieId": "8452",
+  "postId": 17825,
+  "doctype": "<!doctype html>",
+  "tras": 70,
+  "nombre": "it--valencia-design-fest-2026-design-creativita-e-cultura-in-tutta-la-citta",
+  "titulo": "Dove osservare l'eclissi solare totale del 2026 a Valencia"
  },
  {
   "ruta": "/it/veicoli/",
@@ -14077,6 +14400,44 @@
   "tras": 70,
   "nombre": "it--vivere-a-valencia-las-fallas-vs-vita-quotidiana-in-citta",
   "titulo": "Vivere a Valencia: le Fallas e la vita di tutti i giorni"
+ },
+ {
+  "ruta": "/it/wannanow-la-nuova-app-per-scoprire-cosa-fare-a-valencia-in-tempo-reale/",
+  "tipo": "traducida-entrada",
+  "idioma": "it-it",
+  "html": {
+   "lang": "it-IT"
+  },
+  "body": {
+   "data-cmplz": "1",
+   "class": "wp-singular post-template-default single single-post postid-18104 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master theme-hello-elementor woocommerce-no-js translatepress-it_IT hello-elementor-default elementor-default elementor-kit-67 elementor-page elementor-page-18104 elementor-page-8657"
+  },
+  "cabeceraId": "10365",
+  "pieId": "8452",
+  "postId": 18104,
+  "doctype": "<!doctype html>",
+  "tras": 70,
+  "nombre": "it--wannanow-la-nuova-app-per-scoprire-cosa-fare-a-valencia-in-tempo-reale",
+  "titulo": "WannaNow: la nuova app per trovare cose da fare a Valencia"
+ },
+ {
+  "ruta": "/it/weekend-della-mezza-maratona-di-valencia-cosa-fare-se-non-corri/",
+  "tipo": "traducida-entrada",
+  "idioma": "it-it",
+  "html": {
+   "lang": "it-IT"
+  },
+  "body": {
+   "data-cmplz": "1",
+   "class": "wp-singular post-template-default single single-post postid-18035 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master theme-hello-elementor woocommerce-no-js translatepress-it_IT hello-elementor-default elementor-default elementor-kit-67 elementor-page elementor-page-18035 elementor-page-8657"
+  },
+  "cabeceraId": "10365",
+  "pieId": "8452",
+  "postId": 18035,
+  "doctype": "<!doctype html>",
+  "tras": 70,
+  "nombre": "it--weekend-della-mezza-maratona-di-valencia-cosa-fare-se-non-corri",
+  "titulo": "Mezza maratona di Valencia 2026: cosa fare se non si partecipa alla %"
  },
  {
   "ruta": "/it/xativa/",
@@ -15656,6 +16017,25 @@
   "titulo": "Co robić w Walencji: pomysły, których nie można przegapić"
  },
  {
+  "ruta": "/pl/co-robic-w-walencji-w-halloween-2026-r-rozne-pomysly-na-spedzenie-przerazajacego-weekendu/",
+  "tipo": "traducida-entrada",
+  "idioma": "pl-pl",
+  "html": {
+   "lang": "pl-PL"
+  },
+  "body": {
+   "data-cmplz": "1",
+   "class": "wp-singular post-template-default single single-post postid-17949 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master theme-hello-elementor woocommerce-no-js translatepress-pl_PL hello-elementor-default elementor-default elementor-kit-67 elementor-page elementor-page-17949 elementor-page-8657"
+  },
+  "cabeceraId": "10365",
+  "pieId": "8452",
+  "postId": 17949,
+  "doctype": "<!doctype html>",
+  "tras": 70,
+  "nombre": "pl--co-robic-w-walencji-w-halloween-2026-r-rozne-pomysly-na-spedzenie-przerazajacego-weekendu",
+  "titulo": "Gdzie obejrzeć całkowite zaćmienie Słońca w 2026 roku w Walencji"
+ },
+ {
   "ruta": "/pl/co-robic-w-walencji-w-pazdzierniku-2026-r-pomysly-na-spedzanie-czasu-w-miescie-tej-jesieni/",
   "tipo": "traducida-entrada",
   "idioma": "pl-pl",
@@ -15979,6 +16359,25 @@
   "titulo": "Gdzie obejrzeć całkowite zaćmienie Słońca w 2026 roku w Walencji"
  },
  {
+  "ruta": "/pl/halloween-dla-calej-rodziny-co-robic-z-dziecmi-w-walencji/",
+  "tipo": "traducida-entrada",
+  "idioma": "pl-pl",
+  "html": {
+   "lang": "pl-PL"
+  },
+  "body": {
+   "data-cmplz": "1",
+   "class": "wp-singular post-template-default single single-post postid-17973 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master theme-hello-elementor woocommerce-no-js translatepress-pl_PL hello-elementor-default elementor-default elementor-kit-67 elementor-page elementor-page-17973 elementor-page-8657"
+  },
+  "cabeceraId": "10365",
+  "pieId": "8452",
+  "postId": 17973,
+  "doctype": "<!doctype html>",
+  "tras": 70,
+  "nombre": "pl--halloween-dla-calej-rodziny-co-robic-z-dziecmi-w-walencji",
+  "titulo": "Gdzie obejrzeć całkowite zaćmienie Słońca w 2026 roku w Walencji"
+ },
+ {
   "ruta": "/pl/historia-swietego-wincentego-ferrera/",
   "tipo": "traducida-entrada",
   "idioma": "pl-pl",
@@ -16204,7 +16603,7 @@
   "doctype": "<!doctype html>",
   "tras": 70,
   "nombre": "pl--kategoria--co-zobaczyc--strona--2",
-  "titulo": "Co warto zobaczyć – Strona 2 z 2 – Valencia&amp;Go"
+  "titulo": "Co zobaczyć w archiwach - Strona 2 z 2 - Valencia&amp;Go"
  },
  {
   "ruta": "/pl/kategoria/gastronomia/",
@@ -17100,6 +17499,25 @@
   "titulo": "Specjalne rejsy w Walencji | Wycieczki szyte na miarę"
  },
  {
+  "ruta": "/pl/sezon-na-pomarancze-w-walencji-kiedy-sie-zaczyna-i-jak-naprawde-go-przezyc/",
+  "tipo": "traducida-entrada",
+  "idioma": "pl-pl",
+  "html": {
+   "lang": "pl-PL"
+  },
+  "body": {
+   "data-cmplz": "1",
+   "class": "wp-singular post-template-default single single-post postid-18056 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master theme-hello-elementor woocommerce-no-js translatepress-pl_PL hello-elementor-default elementor-default elementor-kit-67 elementor-page elementor-page-18056 elementor-page-8657"
+  },
+  "cabeceraId": "10365",
+  "pieId": "8452",
+  "postId": 18056,
+  "doctype": "<!doctype html>",
+  "tras": 70,
+  "nombre": "pl--sezon-na-pomarancze-w-walencji-kiedy-sie-zaczyna-i-jak-naprawde-go-przezyc",
+  "titulo": "Sezon na pomarańcze w Walencji: kiedy trwa i gdzie można go przeżyć"
+ },
+ {
   "ruta": "/pl/swiety-tydzien-walencja-2025/",
   "tipo": "traducida-entrada",
   "idioma": "pl-pl",
@@ -17252,6 +17670,25 @@
   "titulo": "Dlaczego nie jedzą pomarańczy na ulicy | Valencia &amp; Go"
  },
  {
+  "ruta": "/pl/valencia-design-fest-2026-design-kreatywnosc-i-kultura-w-calym-miescie/",
+  "tipo": "traducida-entrada",
+  "idioma": "pl-pl",
+  "html": {
+   "lang": "pl-PL"
+  },
+  "body": {
+   "data-cmplz": "1",
+   "class": "wp-singular post-template-default single single-post postid-17825 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master theme-hello-elementor woocommerce-no-js translatepress-pl_PL hello-elementor-default elementor-default elementor-kit-67 elementor-page elementor-page-17825 elementor-page-8657"
+  },
+  "cabeceraId": "10365",
+  "pieId": "8452",
+  "postId": 17825,
+  "doctype": "<!doctype html>",
+  "tras": 70,
+  "nombre": "pl--valencia-design-fest-2026-design-kreatywnosc-i-kultura-w-calym-miescie",
+  "titulo": "Gdzie obejrzeć całkowite zaćmienie Słońca w 2026 roku w Walencji"
+ },
+ {
   "ruta": "/pl/valencia-summer/",
   "tipo": "traducida-entrada",
   "idioma": "pl-pl",
@@ -17271,6 +17708,25 @@
   "titulo": "Walencja latem: 10 wskazówek, jak czerpać z niej radość"
  },
  {
+  "ruta": "/pl/wannanow-nowa-aplikacja-dzieki-ktorej-w-czasie-rzeczywistym-dowiesz-sie-co-warto-robic-w-walencji/",
+  "tipo": "traducida-entrada",
+  "idioma": "pl-pl",
+  "html": {
+   "lang": "pl-PL"
+  },
+  "body": {
+   "data-cmplz": "1",
+   "class": "wp-singular post-template-default single single-post postid-18104 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master theme-hello-elementor woocommerce-no-js translatepress-pl_PL hello-elementor-default elementor-default elementor-kit-67 elementor-page elementor-page-18104 elementor-page-8657"
+  },
+  "cabeceraId": "10365",
+  "pieId": "8452",
+  "postId": 18104,
+  "doctype": "<!doctype html>",
+  "tras": 70,
+  "nombre": "pl--wannanow-nowa-aplikacja-dzieki-ktorej-w-czasie-rzeczywistym-dowiesz-sie-co-warto-robic-w-walencji",
+  "titulo": "WannaNow: nowa aplikacja do wyszukiwania pomysłów na spędzenie czasu w Walencji"
+ },
+ {
   "ruta": "/pl/warunki-zakupu/",
   "tipo": "traducida-pagina",
   "idioma": "pl-pl",
@@ -17288,6 +17744,25 @@
   "tras": 70,
   "nombre": "pl--warunki-zakupu",
   "titulo": "Warunki zakupu: Valencia &amp; Go"
+ },
+ {
+  "ruta": "/pl/weekend-z-polmaratonem-w-walencji-co-robic-jesli-nie-biegasz/",
+  "tipo": "traducida-entrada",
+  "idioma": "pl-pl",
+  "html": {
+   "lang": "pl-PL"
+  },
+  "body": {
+   "data-cmplz": "1",
+   "class": "wp-singular post-template-default single single-post postid-18035 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master theme-hello-elementor woocommerce-no-js translatepress-pl_PL hello-elementor-default elementor-default elementor-kit-67 elementor-page elementor-page-18035 elementor-page-8657"
+  },
+  "cabeceraId": "10365",
+  "pieId": "8452",
+  "postId": 18035,
+  "doctype": "<!doctype html>",
+  "tras": 70,
+  "nombre": "pl--weekend-z-polmaratonem-w-walencji-co-robic-jesli-nie-biegasz",
+  "titulo": "Półmaraton w Walencji 2026: co zrobić, jeśli nie biegasz %"
  },
  {
   "ruta": "/pl/wino-walencja-wycieczka-requena/",
@@ -17382,7 +17857,7 @@
   "doctype": "<!doctype html>",
   "tras": 70,
   "nombre": "pl--wycieczki-po-walencji--fallas-w-walencji-w-marcu",
-  "titulo": "Wycieczka po festiwalu Fallas w Walencji z oficjalnym przewodnikiem"
+  "titulo": "Wycieczka po festiwalu Fallas w Walencji z oficjalnym przewodnikiem | Valencia&amp;Go"
  },
  {
   "ruta": "/pl/wycieczki-po-walencji/gymkhana-wokol-walencji/",
@@ -17439,7 +17914,7 @@
   "doctype": "<!doctype html>",
   "tras": 70,
   "nombre": "pl--wycieczki-po-walencji--ruta-seda-valencia-lonja-entrada",
-  "titulo": "Szlak Jedwabny w Walencji wraz z biletem wstępu do Lonja"
+  "titulo": "Szlak Jedwabny w Walencji z biletem wstępu do Lonja | Valencia&amp;Go"
  },
  {
   "ruta": "/pl/wycieczki-po-walencji/strona/2/",
@@ -17572,7 +18047,7 @@
   "doctype": "<!doctype html>",
   "tras": 70,
   "nombre": "pl--wycieczki-po-walencji--wycieczka-po-miescie-sztuki-i-nauki",
-  "titulo": "Wycieczka z przewodnikiem po Mieście Sztuki i Nauki"
+  "titulo": "Wycieczka po Mieście Sztuki i Nauki | Valencia&amp;Go"
  },
  {
   "ruta": "/pl/wycieczki-po-walencji/wycieczka-po-sredniowiecznej-walencji/",
@@ -18085,7 +18560,7 @@
   "doctype": "<!doctype html>",
   "tras": 70,
   "nombre": "pl--wycieczki--utiel-requena-wina-degustacja-serow-wycieczki",
-  "titulo": "Degustacja serów i win w Utiel-Requena"
+  "titulo": "Degustacja serów i win w Utiel-Requena | Valencia&amp;Go"
  },
  {
   "ruta": "/pl/wycieczki/warsztaty-artystow-fallero/",
@@ -18199,7 +18674,7 @@
   "doctype": "<!doctype html>",
   "tras": 70,
   "nombre": "pl--wycieczki--wycieczka-do-jaskin-san-jose-i-wodospadu-salto-de-la-novia",
-  "titulo": "Jaskinie San José i wodospad Salto de la Novia z Walencji"
+  "titulo": "Jaskinie San José i wodospad Salto de la Novia z Walencji | Valencia&amp;Go"
  },
  {
   "ruta": "/pl/wycieczki/wycieczka-do-jaskin-san-jose/",
@@ -18335,7 +18810,7 @@
   "titulo": "Wycieczka z przewodnikiem po Xàtiva: zamek i miasto rodu Borja"
  },
  {
-  "ruta": "/pl/wycieczki/wycieczki-warsztaty-winobrania-w-requena/",
+  "ruta": "/pl/wycieczki/wycieczki-degustacja-win-zachod-slonca-w-requena/",
   "tipo": "traducida-producto",
   "idioma": "pl-pl",
   "html": {
@@ -18350,8 +18825,8 @@
   "postId": 17348,
   "doctype": "<!doctype html>",
   "tras": 70,
-  "nombre": "pl--wycieczki--wycieczki-warsztaty-winobrania-w-requena",
-  "titulo": "Zbiór winogron w Requena z brunch’em | Valencia &amp; Go"
+  "nombre": "pl--wycieczki--wycieczki-degustacja-win-zachod-slonca-w-requena",
+  "titulo": "Degustacja win o zachodzie słońca w Requena | Valencia &amp; Go"
  },
  {
   "ruta": "/pl/xativa/",
@@ -18639,6 +19114,25 @@
   "titulo": "Que hacer en Valencia con niños: 10 ideas divertidas"
  },
  {
+  "ruta": "/que-hacer-en-valencia-en-halloween-2026-planes-diferentes-para-pasar-un-fin-de-semana-de-miedo/",
+  "tipo": "entrada",
+  "idioma": "es-es",
+  "html": {
+   "lang": "es-ES"
+  },
+  "body": {
+   "data-cmplz": "1",
+   "class": "wp-singular post-template-default single single-post postid-17949 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master theme-hello-elementor woocommerce-no-js translatepress-es_ES hello-elementor-default elementor-default elementor-kit-67 elementor-page elementor-page-17949 elementor-page-8657"
+  },
+  "cabeceraId": "10365",
+  "pieId": "8452",
+  "postId": 17949,
+  "doctype": "<!doctype html>",
+  "tras": 70,
+  "nombre": "que-hacer-en-valencia-en-halloween-2026-planes-diferentes-para-pasar-un-fin-de-semana-de-miedo",
+  "titulo": "Dónde ver el eclipse solar total de 2026 en Valencia"
+ },
+ {
   "ruta": "/que-hacer-en-valencia-en-octubre-2026-planes-para-disfrutar-la-ciudad-este-otono/",
   "tipo": "entrada",
   "idioma": "es-es",
@@ -18848,6 +19342,25 @@
   "titulo": "Semana Santa en Valencia 2025: Tradiciones y Planes"
  },
  {
+  "ruta": "/temporada-de-naranjas-en-valencia-cuando-es-y-como-vivirla-de-verdad/",
+  "tipo": "entrada",
+  "idioma": "es-es",
+  "html": {
+   "lang": "es-ES"
+  },
+  "body": {
+   "data-cmplz": "1",
+   "class": "wp-singular post-template-default single single-post postid-18056 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master theme-hello-elementor woocommerce-no-js translatepress-es_ES hello-elementor-default elementor-default elementor-kit-67 elementor-page elementor-page-18056 elementor-page-8657"
+  },
+  "cabeceraId": "10365",
+  "pieId": "8452",
+  "postId": 18056,
+  "doctype": "<!doctype html>",
+  "tras": 70,
+  "nombre": "temporada-de-naranjas-en-valencia-cuando-es-y-como-vivirla-de-verdad",
+  "titulo": "Temporada de naranjas en Valencia: cuándo es y dónde vivirla"
+ },
+ {
   "ruta": "/tomatina-bunol-historia-real/",
   "tipo": "entrada",
   "idioma": "es-es",
@@ -18902,7 +19415,7 @@
   "doctype": "<!doctype html>",
   "tras": 70,
   "nombre": "tours-valencia--fallas-en-valencia-en-marzo",
-  "titulo": "Tour de las Fallas de Valencia con guía oficial"
+  "titulo": "Tour de las Fallas de Valencia con guía oficial | Valencia&amp;Go"
  },
  {
   "ruta": "/tours-valencia/gincana-por-valencia/",
@@ -19016,7 +19529,7 @@
   "doctype": "<!doctype html>",
   "tras": 70,
   "nombre": "tours-valencia--ruta-seda-valencia-lonja-entrada",
-  "titulo": "Ruta de la Seda en Valencia con entrada a la Lonja"
+  "titulo": "Ruta de la Seda en Valencia con entrada a la Lonja | Valencia&amp;Go"
  },
  {
   "ruta": "/tours-valencia/taller-de-paella-en-valencia/",
@@ -19073,7 +19586,7 @@
   "doctype": "<!doctype html>",
   "tras": 70,
   "nombre": "tours-valencia--tour-ciudad-de-las-artes-y-las-ciencias",
-  "titulo": "Visita guiada a la Ciudad de las Artes y las Ciencias"
+  "titulo": "Tour por la Ciudad de las Artes y las Ciencias | Valencia&amp;Go"
  },
  {
   "ruta": "/tours-valencia/tour-de-arte-y-arquitectura/",
@@ -19207,6 +19720,44 @@
   "tras": 70,
   "nombre": "tours-valencia--tours-valencia-tour-tapas-cata-vermut",
   "titulo": "Tour de tapas y cata de vermut en Valencia"
+ },
+ {
+  "ruta": "/un-halloween-para-toda-la-familia-que-hacer-con-ninos-en-valencia/",
+  "tipo": "entrada",
+  "idioma": "es-es",
+  "html": {
+   "lang": "es-ES"
+  },
+  "body": {
+   "data-cmplz": "1",
+   "class": "wp-singular post-template-default single single-post postid-17973 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master theme-hello-elementor woocommerce-no-js translatepress-es_ES hello-elementor-default elementor-default elementor-kit-67 elementor-page elementor-page-17973 elementor-page-8657"
+  },
+  "cabeceraId": "10365",
+  "pieId": "8452",
+  "postId": 17973,
+  "doctype": "<!doctype html>",
+  "tras": 70,
+  "nombre": "un-halloween-para-toda-la-familia-que-hacer-con-ninos-en-valencia",
+  "titulo": "Dónde ver el eclipse solar total de 2026 en Valencia"
+ },
+ {
+  "ruta": "/valencia-design-fest-2026-diseno-creatividad-y-cultura-en-toda-la-ciudad/",
+  "tipo": "entrada",
+  "idioma": "es-es",
+  "html": {
+   "lang": "es-ES"
+  },
+  "body": {
+   "data-cmplz": "1",
+   "class": "wp-singular post-template-default single single-post postid-17825 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master theme-hello-elementor woocommerce-no-js translatepress-es_ES hello-elementor-default elementor-default elementor-kit-67 elementor-page elementor-page-17825 elementor-page-8657"
+  },
+  "cabeceraId": "10365",
+  "pieId": "8452",
+  "postId": 17825,
+  "doctype": "<!doctype html>",
+  "tras": 70,
+  "nombre": "valencia-design-fest-2026-diseno-creatividad-y-cultura-en-toda-la-ciudad",
+  "titulo": "Dónde ver el eclipse solar total de 2026 en Valencia"
  },
  {
   "ruta": "/valencia-verano/",
@@ -19359,6 +19910,25 @@
   "tras": 70,
   "nombre": "vivir-en-valencia-las-fallas-vs-la-vida-cotidiana-en-la-ciudad",
   "titulo": "Vivir en Valencia: las Fallas y el día a día"
+ },
+ {
+  "ruta": "/wannanow-la-nueva-app-para-descubrir-que-hacer-en-valencia-en-tiempo-real/",
+  "tipo": "entrada",
+  "idioma": "es-es",
+  "html": {
+   "lang": "es-ES"
+  },
+  "body": {
+   "data-cmplz": "1",
+   "class": "wp-singular post-template-default single single-post postid-18104 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master theme-hello-elementor woocommerce-no-js translatepress-es_ES hello-elementor-default elementor-default elementor-kit-67 elementor-page elementor-page-18104 elementor-page-8657"
+  },
+  "cabeceraId": "10365",
+  "pieId": "8452",
+  "postId": 18104,
+  "doctype": "<!doctype html>",
+  "tras": 70,
+  "nombre": "wannanow-la-nueva-app-para-descubrir-que-hacer-en-valencia-en-tiempo-real",
+  "titulo": "WannaNow: la nueva app para encontrar planes en Valencia"
  },
  {
   "ruta": "/xativa/",
