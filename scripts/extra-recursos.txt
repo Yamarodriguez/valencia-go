@@ -6,6 +6,9 @@
 /wp-content/plugins/elementor/assets/js/chunks/section-stretched-section.min.js
 /wp-content/plugins/elementor/assets/js/chunks/text-editor.min.js
 /wp-content/plugins/elementor/assets/lib/dialog/dialog.min.js
+/wp-content/plugins/elementor/assets/css/conditionals/dialog.min.css
+/wp-content/plugins/elementor/assets/css/conditionals/lightbox.min.css
+/wp-content/plugins/elementor/assets/lib/share-link/share-link.min.js
 /wp-content/uploads/sb-instagram-feed-images/721333001_18415757797198112_6552893297625082866_nfull.webp
 /wp-content/uploads/sb-instagram-feed-images/721333001_18415757797198112_6552893297625082866_nlow.webp
 /wp-content/uploads/sb-instagram-feed-images/721736580_18416200039198112_1102597848240268450_nfull.webp
