@@ -121,11 +121,60 @@ body.elementor-kit-67 .elementor-location-header .elementor-nav-menu--dropdown a
 body.elementor-kit-67 .elementor-location-header .elementor-nav-menu--dropdown a:hover { background: var(--vg-arena) !important; color: var(--vg-naranja) !important; }
 /* logotipo: la versión azul (el blanco no se ve sobre la cabecera blanca) */
 body.elementor-kit-67 .elementor-location-header .elementor-widget-image img { content: url("/wp-content/uploads/2026/04/logo-valenciaandgo-azul.png"); width: auto !important; max-height: 44px; }
-/* selector de idioma: píldora fina */
+/* selector de idioma: botón compacto (bandera redonda + código) que se abre en una tarjeta.
+   Vale para el de ordenador y el del móvil; el ancla invisible lleva las mismas medidas para que no se mueva nada. */
 body.elementor-kit-67 .elementor-location-header .trp-shortcode-switcher__wrapper {
   --bg: #fff !important; --bg-hover: var(--vg-arena) !important; --text: var(--vg-tinta) !important; --text-hover: var(--vg-naranja) !important;
-  --border: 1px solid var(--vg-linea) !important; --border-color: var(--vg-linea) !important; --border-radius: 999px !important;
+  --border: 1px solid var(--vg-linea) !important; --border-color: var(--vg-linea) !important; --border-radius: 12px !important;
+  --flag-size: 20px !important; --flag-radius: 50% !important; --font-size: 13px !important;
 }
+body.elementor-kit-67 .elementor-location-header .trp-shortcode-switcher {
+  padding: 3px 0 !important; transition: box-shadow .2s ease, border-color .2s ease;
+}
+body.elementor-kit-67 .elementor-location-header .trp-shortcode-overlay:hover { border-color: #CFC6BA !important; }
+body.elementor-kit-67 .elementor-location-header .trp-shortcode-overlay.is-open,
+body.elementor-kit-67 .elementor-location-header .trp-shortcode-overlay[aria-expanded="true"] {
+  left: auto; right: 0; min-width: 172px; box-shadow: 0 14px 34px rgba(11, 34, 52, .16);
+}
+/* en móvil el hueco del selector es más ancho que el botón: la tarjeta se abre desde el botón, no desde el borde */
+@media (max-width: 767px) {
+  body.elementor-kit-67 .elementor-location-header .trp-shortcode-overlay.is-open,
+  body.elementor-kit-67 .elementor-location-header .trp-shortcode-overlay[aria-expanded="true"] { left: 0; right: auto; }
+}
+body.elementor-kit-67 .elementor-location-header .trp-current-language-item__wrapper { padding-right: 10px !important; gap: 4px; }
+body.elementor-kit-67 .elementor-location-header .trp-shortcode-arrow { width: 16px; height: 16px; }
+body.elementor-kit-67 .elementor-location-header .trp-language-item {
+  padding: 5px 10px !important; gap: 8px !important; min-height: 20px; border-radius: 8px; margin: 0 4px;
+}
+body.elementor-kit-67 .elementor-location-header .trp-language-item__current { margin: 0; }
+body.elementor-kit-67 .elementor-location-header .trp-flag-image {
+  aspect-ratio: 1 / 1 !important; object-fit: cover; box-shadow: 0 0 0 1px rgba(11, 34, 52, .14);
+}
+/* la lista abierta: separada del botón por una línea fina */
+body.elementor-kit-67 .elementor-location-header .trp-shortcode-switcher.is-open .trp-switcher-dropdown-list,
+body.elementor-kit-67 .elementor-location-header .trp-shortcode-switcher[aria-expanded="true"] .trp-switcher-dropdown-list {
+  border-top: 1px solid var(--vg-linea); margin-top: 4px; padding-top: 4px;
+}
+/* nombres: el botón muestra el código (ES, EN...) y la lista cada idioma en su lengua.
+   El nombre original sigue en la página (tamaño 0) para los lectores de pantalla; lo añadido no se lee (alt ""). */
+body.elementor-kit-67 .elementor-location-header .trp-language-item-name {
+  font-size: 0 !important; font-family: "Lato", -apple-system, "Segoe UI", sans-serif !important; line-height: 1.2;
+}
+body.elementor-kit-67 .elementor-location-header .trp-language-item-name::after {
+  font-size: 14px; font-weight: 700; color: var(--vg-tinta);
+}
+body.elementor-kit-67 .elementor-location-header .trp-language-item:hover .trp-language-item-name::after { color: var(--vg-naranja); }
+body.elementor-kit-67 .elementor-location-header .trp-language-item:has(img[src*="/es_ES."]) .trp-language-item-name::after { content: "Español" / ""; }
+body.elementor-kit-67 .elementor-location-header .trp-language-item:has(img[src*="/en_GB."]) .trp-language-item-name::after { content: "English" / ""; }
+body.elementor-kit-67 .elementor-location-header .trp-language-item:has(img[src*="/it_IT."]) .trp-language-item-name::after { content: "Italiano" / ""; }
+body.elementor-kit-67 .elementor-location-header .trp-language-item:has(img[src*="/fr_FR."]) .trp-language-item-name::after { content: "Français" / ""; }
+body.elementor-kit-67 .elementor-location-header .trp-language-item:has(img[src*="/pl_PL."]) .trp-language-item-name::after { content: "Polski" / ""; }
+body.elementor-kit-67 .elementor-location-header .trp-language-item__current .trp-language-item-name::after { font-size: 13px; letter-spacing: .06em; }
+body.elementor-kit-67 .elementor-location-header .trp-language-item__current:has(img[src*="/es_ES."]) .trp-language-item-name::after { content: "ES" / ""; }
+body.elementor-kit-67 .elementor-location-header .trp-language-item__current:has(img[src*="/en_GB."]) .trp-language-item-name::after { content: "EN" / ""; }
+body.elementor-kit-67 .elementor-location-header .trp-language-item__current:has(img[src*="/it_IT."]) .trp-language-item-name::after { content: "IT" / ""; }
+body.elementor-kit-67 .elementor-location-header .trp-language-item__current:has(img[src*="/fr_FR."]) .trp-language-item-name::after { content: "FR" / ""; }
+body.elementor-kit-67 .elementor-location-header .trp-language-item__current:has(img[src*="/pl_PL."]) .trp-language-item-name::after { content: "PL" / ""; }
 
 /* ================= fotos principales (portada y categorías) ================= */
 .elementor-70 .elementor-element.elementor-element-dff3c28 { --min-height: 86vh; }
@@ -247,7 +296,7 @@ body.elementor-kit-67 .elementor-location-footer .elementor-social-icon svg { fi
 body.elementor-kit-67 .elementor-location-footer .elementor-social-icon:hover { background-color: var(--vg-naranja) !important; }
 /* logotipo del pie en blanco; los sellos (Turisme, Unión Europea, socios) sobre tarjeta blanca para que se lean */
 body.elementor-kit-67 .elementor-location-footer .elementor-widget-image img[src*="valencia_go-svg"] { filter: brightness(0) invert(1); }
-body.elementor-kit-67 .elementor-location-footer .elementor-widget-image img:not([src*="valencia_go"]) { background: #fff; padding: 8px; border-radius: 10px !important; box-sizing: content-box; }
+body.elementor-kit-67 .elementor-location-footer .elementor-widget-image img:not([src*="valencia_go"]) { background: #fff; padding: 8px; border-radius: 10px !important; box-sizing: border-box; }
 body.elementor-kit-67 .elementor-location-footer .elementor-divider-separator { border-color: rgba(255, 255, 255, .12) !important; }
 
 /* ================= aviso de cookies ================= */
