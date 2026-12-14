@@ -48,9 +48,10 @@ body.elementor-kit-67 h1, body.elementor-kit-67 h1.elementor-heading-title { fon
 body.elementor-kit-67 h2, body.elementor-kit-67 h2.elementor-heading-title { font-weight: 900 !important; letter-spacing: -0.02em; line-height: 1.15 !important; }
 body.elementor-kit-67 h3, body.elementor-kit-67 h3.elementor-heading-title,
 body.elementor-kit-67 h4, body.elementor-kit-67 h4.elementor-heading-title { font-weight: 700 !important; letter-spacing: -0.01em; line-height: 1.3 !important; }
-/* color de titulares: solo los que no traen color propio (los de foto siguen blancos) */
-body.elementor-kit-67 h1, body.elementor-kit-67 h2, body.elementor-kit-67 h3, body.elementor-kit-67 h4,
-body.elementor-kit-67 .elementor-heading-title { color: var(--vg-tinta); }
+/* color de titulares: solo los de Elementor sin color propio (los de foto siguen blancos) y los del
+   texto de los artículos; los bloques HTML propios (p. ej. el de Navidad, .vgn) conservan el suyo */
+body.elementor-kit-67 .elementor-heading-title,
+body.elementor-kit-67 .elementor-widget-text-editor :is(h1, h2, h3, h4) { color: var(--vg-tinta); }
 body.elementor-kit-67 .elementor-widget-text-editor { color: var(--vg-texto); line-height: 1.7; }
 body.elementor-kit-67 .elementor-widget-text-editor strong, body.elementor-kit-67 .elementor-widget-text-editor b { color: inherit; font-weight: 700; }
 body.elementor-kit-67 .elementor-widget-text-editor a:not(.elementor-button) { color: var(--vg-azul); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
