@@ -209,7 +209,8 @@ traducidas): antes de la Fase 7 hay que repetir la cadena de datos.
   el logotipo), titulares azul marino #0B2234, naranja #D14E0A solo en
   botones y acentos, fichas de tour blancas con sombra, pie azul marino con
   los sellos sobre tarjeta blanca. El selector de la web de pruebas tiene
-  Original · Nuevo. Falta el visto bueno del propietario; no está en main.
+  Original · Nuevo (al entrar sale Original). El 15-12-2026 el propietario
+  pidió subir todo a Netlify: está en main. Falta que diga con cuál se queda.
   Anchos de página comprobados igual que el original en 11 páginas a 390,
   768 y 1366 (/quienes-somos/ ya se salía en el original).
 - 2-12-2026: main volvió a publicar la copia fiel (df03498); la web
@@ -218,7 +219,7 @@ traducidas): antes de la Fase 7 hay que repetir la cadena de datos.
 - Hecho Fase 0 (5-10-2026, 83b72f8); Fase 1 (5-10-2026, ec93a15…a313e80);
   Fase 2 (6-10-2026, 7acd4ab…c3a9c3f): 1.020 páginas, todo a 0.
 - Fases 5 y 6 y preparación de la 7: 6-10-2026 (ver arriba).
-- La copia es del 14-12-2026 (cadena de datos repetida entera, d7d0700):
+- La copia es del 14-12-2026 (cadena de datos repetida entera, 0bc71b6):
   1.050 páginas. Entraron 35 nuevas (7 en 5 idiomas: Halloween ×2, Design
   Fest, media maratón, naranjas, Wannanow y la excursión de cata al
   atardecer en Requena); salieron 5 (vendimia en Requena, 404 en vivo; su
